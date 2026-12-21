@@ -1,1166 +1,2976 @@
 {
-  "fetched_at": "2026-12-20T00:18:07.367045+00:00",
-  "job_count": 135,
+  "fetched_at": "2026-12-21T00:19:31.863767+00:00",
+  "job_count": 315,
   "jobs": [
     {
-      "title": "Senior Manager of Compliance",
+      "title": "Safety Business Partner",
       "company": null,
       "location": null,
-      "url": "https://au.jora.com/job/Manager-a4e6492cc4173187ed39245d3ce92b7a",
+      "url": "https://au.jora.com/job/Safety-Business-Partner-4694ad85715e26000c3ee2a709975904",
       "posted_date": null,
       "snippet": null,
       "source": "jora",
-      "fetched_at": "2026-12-20T00:17:04.125813+00:00"
+      "fetched_at": "2026-12-21T00:16:35.885365+00:00"
     },
     {
-      "title": "Quality Assurance Coordinator - Leeton",
-      "company": "SunRice Group",
-      "location": "Leeton, New South Wales, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4471870079",
+      "title": "Senior Data Analyst",
+      "company": null,
+      "location": null,
+      "url": "https://au.jora.com/job/Data-Analyst-41904662d774491cb68d6202db81d9ef",
+      "posted_date": null,
+      "snippet": null,
+      "source": "jora",
+      "fetched_at": "2026-12-21T00:16:35.885544+00:00"
+    },
+    {
+      "title": "Entomologist (Industry Engagement)",
+      "company": "Queensland Government",
+      "location": "Toowoomba, Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504513897",
       "posted_date": null,
       "snippet": null,
       "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:07.413093+00:00"
+      "fetched_at": "2026-12-21T00:16:46.584478+00:00"
     },
     {
-      "title": "Senior Technical Assurance Officer",
-      "company": "ASC Pty Ltd",
-      "location": "Cooloongup, Western Australia, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4492753962",
+      "title": "Entomologist (Industry Engagement)",
+      "company": "Department of Primary Industries (Queensland)",
+      "location": "Toowoomba, Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504537182",
       "posted_date": null,
       "snippet": null,
       "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:07.413407+00:00"
+      "fetched_at": "2026-12-21T00:16:46.584613+00:00"
     },
     {
-      "title": "Concrete Field Tester",
-      "company": "Heidelberg Materials Australia",
-      "location": "Oakleigh South, Victoria, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4495815088",
+      "title": "Supply Chain Project Manager",
+      "company": "JING & CO.",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4503364172",
       "posted_date": null,
       "snippet": null,
       "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:07.413531+00:00"
+      "fetched_at": "2026-12-21T00:16:46.584707+00:00"
     },
     {
-      "title": "Warehousing (JD Vanguard Graduate Program)",
-      "company": "JD.COM",
-      "location": "Greater Melbourne Area",
-      "url": "https://www.linkedin.com/jobs/view/4495311087",
+      "title": "Food Safety Auditor - Australia",
+      "company": "LRQA",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504531858",
       "posted_date": null,
       "snippet": null,
       "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:07.413641+00:00"
+      "fetched_at": "2026-12-21T00:16:46.584789+00:00"
     },
     {
-      "title": "Materials Technician",
-      "company": "Heidelberg Materials Australia",
-      "location": "Oakleigh South, Victoria, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4495598654",
+      "title": "Production Technician",
+      "company": "Samsara Eco",
+      "location": "Williamsdale, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504536701",
       "posted_date": null,
       "snippet": null,
       "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:07.413744+00:00"
+      "fetched_at": "2026-12-21T00:16:46.584869+00:00"
     },
     {
-      "title": "Plumbing Inspector",
-      "company": "Mackay Regional Council",
-      "location": "Mackay, Queensland, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4477341949",
+      "title": "Laboratory Technicians",
+      "company": "ALS",
+      "location": "Wangara, Western Australia, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4470157105",
       "posted_date": null,
       "snippet": null,
       "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:07.413852+00:00"
+      "fetched_at": "2026-12-21T00:16:46.584977+00:00"
     },
     {
-      "title": "Test Engineer - Electromechanical Manufactured Product Verification and Validation (non-software)",
-      "company": "ScrumCraft",
-      "location": "Adelaide, South Australia, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4504309435",
+      "title": "Principal Research Agronomist",
+      "company": "Department of Primary Industries (Queensland)",
+      "location": "Toowoomba, Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504524814",
       "posted_date": null,
       "snippet": null,
       "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:07.413988+00:00"
+      "fetched_at": "2026-12-21T00:16:46.585057+00:00"
     },
     {
-      "title": "Validation & Verification Engineer TopSky One",
-      "company": "Thales",
-      "location": "Melbourne, Victoria, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4480327130",
+      "title": "Principal Research Agronomist",
+      "company": "Queensland Government",
+      "location": "Toowoomba, Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504525444",
       "posted_date": null,
       "snippet": null,
       "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:07.414097+00:00"
+      "fetched_at": "2026-12-21T00:16:46.585135+00:00"
     },
     {
-      "title": "Certification Engineer - Electromechanical Manufactured Products (non-software)",
-      "company": "ScrumCraft",
-      "location": "Adelaide, South Australia, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4504309454",
+      "title": "Planner/Senior Planner",
+      "company": "RPS",
+      "location": "Cairns, Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4426564763",
       "posted_date": null,
       "snippet": null,
       "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:07.414201+00:00"
+      "fetched_at": "2026-12-21T00:17:02.411020+00:00"
     },
     {
-      "title": "Project Engineer",
-      "company": "BMD Group",
-      "location": "Perth, Western Australia, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4492547813",
+      "title": "Quantitative Trader / Researcher - APAC",
+      "company": "Tower Research Capital",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4387255995",
       "posted_date": null,
       "snippet": null,
       "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:07.414327+00:00"
+      "fetched_at": "2026-12-21T00:17:02.411136+00:00"
     },
     {
-      "title": "Engineers - Logan to Gold Coast Faster Rail",
-      "company": "CPB Contractors",
+      "title": "Estimator",
+      "company": "Resourceful Recruitment",
       "location": "Brisbane, Queensland, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4477398538",
+      "url": "https://www.linkedin.com/jobs/view/4503633111",
       "posted_date": null,
       "snippet": null,
       "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:07.414428+00:00"
+      "fetched_at": "2026-12-21T00:17:02.411220+00:00"
     },
     {
-      "title": "Audits and Advisory Coordinator (Aviation)",
-      "company": "Avlaw Aviation Consulting",
-      "location": "North Sydney, New South Wales, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4503348074",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:07.414528+00:00"
-    },
-    {
-      "title": "Construction Engineer",
-      "company": "Fluor Corporation",
-      "location": "Adelaide, South Australia, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4495807053",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:07.414626+00:00"
-    },
-    {
-      "title": "Site/ Project Engineer",
-      "company": "VINCI",
-      "location": "Macquarie Park, New South Wales, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4504346304",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:07.414726+00:00"
-    },
-    {
-      "title": "Technician \u2013 Occupational Hygiene & Hazardous Materials",
-      "company": "WSP in Australia",
-      "location": "Adelaide, South Australia, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4488092815",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:07.414833+00:00"
-    },
-    {
-      "title": "Site/ Project Engineer",
-      "company": "Freyssinet",
-      "location": "Macquarie Park, New South Wales, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4504355212",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:07.414973+00:00"
-    },
-    {
-      "title": "Site Supervisor",
-      "company": "Dematic",
-      "location": "Acacia Ridge, Queensland, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4441505985",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:07.415081+00:00"
-    },
-    {
-      "title": "Field Service Representative",
-      "company": "Veolia",
-      "location": "Kalgoorlie, Western Australia, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4504329230",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:07.415182+00:00"
-    },
-    {
-      "title": "Senior Quality Engineer - Mobile",
-      "company": "Rabobank Australia",
-      "location": "Sydney, New South Wales, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4488142093",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:07.415299+00:00"
-    },
-    {
-      "title": "Clinical Governance Officer",
-      "company": "Leukaemia Foundation",
-      "location": "Sydney, New South Wales, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4503382523",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:07.415400+00:00"
-    },
-    {
-      "title": "Test Readiness and Transition Analyst",
-      "company": "Talent",
-      "location": "Sydney, New South Wales, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4502587124",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:07.415500+00:00"
-    },
-    {
-      "title": "Site Supervisor",
-      "company": "BOC South Pacific",
-      "location": "Olympic Dam, South Australia, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4503362830",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:07.415598+00:00"
-    },
-    {
-      "title": "Fit-Out Manager",
-      "company": "Kapitol",
-      "location": "Melbourne, Victoria, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4474888741",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:07.415695+00:00"
-    },
-    {
-      "title": "Operations & QA Reviewer (AI Agent Evaluation) - $70/hr",
-      "company": "Talent Wall",
-      "location": "Australia",
-      "url": "https://www.linkedin.com/jobs/view/4502587946",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:07.415796+00:00"
-    },
-    {
-      "title": "Infrastructure Test Manager",
-      "company": "Talent",
-      "location": "Sydney, New South Wales, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4504320095",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:07.416124+00:00"
-    },
-    {
-      "title": "Project Manager",
-      "company": "Higgins Coatings",
-      "location": "Cairns, Queensland, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4503350767",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:07.416273+00:00"
-    },
-    {
-      "title": "Warehousing & Materials Officer | Coppabella | 9:5",
-      "company": "Civeo Australia",
-      "location": "Townsville, Queensland, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4460476560",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:07.416387+00:00"
-    },
-    {
-      "title": "Business Analyst - Service Delivery Improvement | 6 Month Contract Broadview, SA",
-      "company": "SACARE",
-      "location": "Broadview, South Australia, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4502801061",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:07.416494+00:00"
-    },
-    {
-      "title": "Laboratory Assistant | Callide Mine Site",
-      "company": "ALS",
-      "location": "Biloela, Queensland, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4451607663",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:07.416595+00:00"
-    },
-    {
-      "title": "Civil Engineer, Land Infrastructure | Regional Opportunity - Mackay",
-      "company": "Aurecon",
-      "location": "Mackay, Queensland, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4471890486",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:07.416693+00:00"
-    },
-    {
-      "title": "Quality Assurance Manager",
-      "company": "\u00bb Packaging \u00ab",
-      "location": "Sydney, New South Wales, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4504304596",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:07.416795+00:00"
-    },
-    {
-      "title": "Piping, Civil & Earthworks Supervisor",
-      "company": "PPS Group",
-      "location": "Western Australia, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4498103873",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:07.416897+00:00"
-    },
-    {
-      "title": "Site Manager",
-      "company": "BESIX Watpac",
-      "location": "Cairns, Queensland, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4471414498",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:07.417015+00:00"
-    },
-    {
-      "title": "Project/Depot Manager - Flood Warning Infrastructure",
-      "company": "ALS",
-      "location": "Yatala, Queensland, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4485893863",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:07.417129+00:00"
-    },
-    {
-      "title": "Mine Operations Supervisor",
-      "company": "Glencore Australia",
-      "location": "Perth, Western Australia, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4496288241",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:07.417254+00:00"
-    },
-    {
-      "title": "Mechanical Engineer - Asset Integrity",
-      "company": "Airswift",
-      "location": "Melbourne, Victoria, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4498114601",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:07.417354+00:00"
-    },
-    {
-      "title": "Commissioning Technician",
-      "company": "dormakaba Australia & New Zealand",
-      "location": "Moorebank, New South Wales, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4456205626",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:07.417450+00:00"
-    },
-    {
-      "title": "Business Improvement Lead",
-      "company": "Endeavour Group",
-      "location": "Sydney, New South Wales, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4488102721",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:07.417553+00:00"
-    },
-    {
-      "title": "Graduate Engineer (Gordon Brothers)",
-      "company": "Johnson Controls",
-      "location": "Melbourne, Victoria, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4491907756",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:07.417668+00:00"
-    },
-    {
-      "title": "Senior Consultant - Environmental Management",
-      "company": "Fyfe",
-      "location": "Sydney, New South Wales, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4504191991",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:07.417774+00:00"
-    },
-    {
-      "title": "Laboratory Technician",
-      "company": "ALS",
-      "location": "Sydney, New South Wales, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4485887014",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:07.417873+00:00"
-    },
-    {
-      "title": "Aquaculture Technician - Feed Night Shift",
-      "company": "Tassal Group",
-      "location": "Proserpine, Queensland, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4461394801",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:15.335469+00:00"
-    },
-    {
-      "title": "Production Manager",
-      "company": "\u00bb Packaging \u00ab",
-      "location": "Melbourne, Victoria, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4504315050",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:15.335579+00:00"
-    },
-    {
-      "title": "Professional Services Embryologist",
-      "company": "Trans Ova",
-      "location": "Queensland, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4488018413",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:15.335683+00:00"
-    },
-    {
-      "title": "Production Technician - FCC",
-      "company": "CSL",
-      "location": "Tullamarine, Victoria, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4501330065",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:15.335883+00:00"
-    },
-    {
-      "title": "Fulfillment Technology Analyst",
-      "company": "HelloFresh",
-      "location": "Sydney, New South Wales, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4488161079",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:15.336009+00:00"
-    },
-    {
-      "title": "Technical Specialist - Fabrication + Technical Business Development, JBS - Scoresby VIC",
-      "company": "Blackwoods",
-      "location": "Scoresby, Victoria, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4471852211",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:15.336113+00:00"
-    },
-    {
-      "title": "Sales Development Representative",
-      "company": "The Nudge Group",
-      "location": "Sydney, New South Wales, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4503327703",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:31.637014+00:00"
-    },
-    {
-      "title": "Associate Ecologist",
-      "company": "SLR Consulting",
-      "location": "Cairns, Queensland, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4270707089",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:31.637176+00:00"
-    },
-    {
-      "title": "CyberCX - Manager - Strategy & Consulting Canberra",
-      "company": "CyberCX, Part of Accenture",
+      "title": "Cyber Security Manager \u2013 Incident and Risk (Defence)",
+      "company": "OCRT Consulting",
       "location": "Canberra, Australian Capital Territory, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4469447841",
+      "url": "https://www.linkedin.com/jobs/view/4504550222",
       "posted_date": null,
       "snippet": null,
       "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:31.637291+00:00"
+      "fetched_at": "2026-12-21T00:17:02.411304+00:00"
     },
     {
-      "title": "Mental Health Registered Nurse",
-      "company": "Serco",
-      "location": "Forest Hill, New South Wales, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4485894600",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:31.637397+00:00"
-    },
-    {
-      "title": "Director, Business Development, Channel & Alliances",
-      "company": "Objective Corporation",
+      "title": "Senior Underwriter",
+      "company": "Kennedy Reid | Recruitment Agency",
       "location": "Melbourne, Victoria, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4479807228",
+      "url": "https://www.linkedin.com/jobs/view/4503639034",
       "posted_date": null,
       "snippet": null,
       "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:31.637513+00:00"
+      "fetched_at": "2026-12-21T00:17:02.411379+00:00"
     },
     {
-      "title": "Maintenance Officer - RSPCA NSW Sydney Adoption Centre Full Time Permanent",
-      "company": "RSPCA NSW",
-      "location": "Yagoona, New South Wales, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4502592604",
+      "title": "Technical Director \u2013 Radiological and Environmental Protection",
+      "company": "Australian Submarine Agency",
+      "location": "Port Adelaide, South Australia, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4503626465",
       "posted_date": null,
       "snippet": null,
       "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:31.637679+00:00"
-    },
-    {
-      "title": "Audit Manager",
-      "company": "RSM Australia",
-      "location": "Perth, Western Australia, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4469389892",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:31.637886+00:00"
-    },
-    {
-      "title": "Post-Doctoral Research Associate",
-      "company": "The University of Western Australia",
-      "location": "Crawley, Western Australia, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4495811501",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:31.638021+00:00"
-    },
-    {
-      "title": "Senior Threat & Attack Researcher",
-      "company": "Optus",
-      "location": "Canberra, Australian Capital Territory, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4487750885",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:31.638122+00:00"
-    },
-    {
-      "title": "Senior Clinical Research Coordinator",
-      "company": "Nucleus Network",
-      "location": "St Leonards, New South Wales, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4503324260",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:31.638283+00:00"
+      "fetched_at": "2026-12-21T00:17:02.411457+00:00"
     },
     {
       "title": "Medical Officer - DFR",
       "company": "Serco",
       "location": "Canberra, Australian Capital Territory, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4460459909",
+      "url": "https://www.linkedin.com/jobs/view/4460455924",
       "posted_date": null,
       "snippet": null,
       "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:31.638386+00:00"
+      "fetched_at": "2026-12-21T00:17:02.411532+00:00"
     },
     {
-      "title": "Senior AI Data Generalist",
-      "company": "RemoExperts",
-      "location": "Australia",
-      "url": "https://www.linkedin.com/jobs/view/4470695309",
+      "title": "Technical Director \u2013 Radiological and Environmental Protection",
+      "company": "Australian Submarine Agency",
+      "location": "Majura, Australian Capital Territory, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4503621761",
       "posted_date": null,
       "snippet": null,
       "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:31.638487+00:00"
-    },
-    {
-      "title": "Principal Ecologist",
-      "company": "SLR Consulting",
-      "location": "New Lambton, New South Wales, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4452377184",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:31.638605+00:00"
-    },
-    {
-      "title": "Enterprise Security Manager",
-      "company": "Canva",
-      "location": "Canberra, Australian Capital Territory, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4488095784",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:31.638704+00:00"
-    },
-    {
-      "title": "Quantitative Researcher",
-      "company": "VivCourt Trading",
-      "location": "Sydney, New South Wales, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4486955161",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:31.638802+00:00"
-    },
-    {
-      "title": "Principal - Contaminated Lands",
-      "company": "RPS",
-      "location": "Subiaco, Western Australia, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4426548854",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:31.638900+00:00"
-    },
-    {
-      "title": "Registered Nurse, Mental Health Unit - Sutherland MHS",
-      "company": "South Eastern Sydney Local Health District (SESLHD)",
-      "location": "Greater Sydney Area",
-      "url": "https://www.linkedin.com/jobs/view/4502610374",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:31.639041+00:00"
-    },
-    {
-      "title": "Senior Project Manager (Australia)",
-      "company": "Worldwide Clinical Trials",
-      "location": "Sydney, New South Wales, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4495350363",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:31.639144+00:00"
-    },
-    {
-      "title": "CyberCX - Manager - GRC",
-      "company": "CyberCX, Part of Accenture",
-      "location": "Canberra, Australian Capital Territory, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4470312083",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:31.639242+00:00"
-    },
-    {
-      "title": "Senior Project Manager (Australia)",
-      "company": "Worldwide Clinical Trials",
-      "location": "Noosa, Queensland, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4495356202",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:31.639341+00:00"
-    },
-    {
-      "title": "Certified Practicing Valuer",
-      "company": "Opteon AUS & NZ",
-      "location": "Devonport, Tasmania, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4462802748",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:31.639440+00:00"
-    },
-    {
-      "title": "Senior Engineer/Consultant- Noise, Acoustics and Vibration",
-      "company": "RWDI",
-      "location": "Sydney, New South Wales, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4501418806",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:31.639546+00:00"
-    },
-    {
-      "title": "SCRA",
-      "company": "ICON Strategic Solutions",
-      "location": "Sydney, New South Wales, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4490118617",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:31.639645+00:00"
-    },
-    {
-      "title": "Assistant Clinical Research Associate",
-      "company": "Thermo Fisher Scientific",
-      "location": "Adelaide, South Australia, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4503341524",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:31.639745+00:00"
-    },
-    {
-      "title": "Research Fellow - Biomass Conversion and Bioprocess Engineering",
-      "company": "The University of Queensland",
-      "location": "St Lucia, Queensland, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4488102861",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:31.639844+00:00"
-    },
-    {
-      "title": "Project Manager - Software Engineering",
-      "company": "Sideshow Consulting",
-      "location": "Macquarie Park, New South Wales, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4503345316",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:31.640007+00:00"
+      "fetched_at": "2026-12-21T00:17:02.411608+00:00"
     },
     {
       "title": "Business Development Representative",
-      "company": "Braze",
-      "location": "Sydney, New South Wales, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4470650271",
+      "company": "AMCS Group",
+      "location": "Greater Sydney Area",
+      "url": "https://www.linkedin.com/jobs/view/4486260679",
       "posted_date": null,
       "snippet": null,
       "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:31.640117+00:00"
+      "fetched_at": "2026-12-21T00:17:02.411683+00:00"
     },
     {
-      "title": "Spare Parts Interpreter",
-      "company": "Swissport",
-      "location": "Mascot, New South Wales, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4460472838",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:31.640227+00:00"
-    },
-    {
-      "title": "Radiographer.",
-      "company": "I-MED Radiology Network",
-      "location": "Cairns, Queensland, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4486909808",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:31.640325+00:00"
-    },
-    {
-      "title": "Data Scientist",
-      "company": "Telix Pharmaceuticals Limited",
-      "location": "Melbourne, Victoria, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4488021143",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:31.640423+00:00"
-    },
-    {
-      "title": "Permanent Registered Nurse - Short Stay Surgical Unit (SSSU)",
-      "company": "Sydney Children's Hospitals Network",
-      "location": "Westmead, New South Wales, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4488099012",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:31.640522+00:00"
-    },
-    {
-      "title": "Freshwater Ecologist",
-      "company": "Environs Kimberley",
-      "location": "Broome, Western Australia, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4503339451",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:31.640623+00:00"
-    },
-    {
-      "title": "Assistant Clinical Research Associate",
+      "title": "Senior Clinical Research Associate (Brisbane)",
       "company": "Thermo Fisher Scientific",
+      "location": "Brisbane, Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4494291020",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:02.411771+00:00"
+    },
+    {
+      "title": "Lecturer - Nursing",
+      "company": "CQUniversity",
+      "location": "Rockhampton, Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504545228",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:02.411845+00:00"
+    },
+    {
+      "title": "Senior/Principal Applied Scientist",
+      "company": "Oracle",
+      "location": "Australia",
+      "url": "https://www.linkedin.com/jobs/view/4502834703",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:02.411918+00:00"
+    },
+    {
+      "title": "R&D Manager",
+      "company": "ITW Construction Products - Asia Pacific",
+      "location": "Dandenong South, Victoria, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4452489946",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:02.412006+00:00"
+    },
+    {
+      "title": "Credit Research Analyst",
+      "company": "Susquehanna International Group",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4434953089",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:02.412153+00:00"
+    },
+    {
+      "title": "Engineering Manager - Cloud Networks",
+      "company": "Xero",
+      "location": "Melbourne, Victoria, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4486938926",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:02.412227+00:00"
+    },
+    {
+      "title": "Talent Acquisition Specialist (Sourcing)",
+      "company": "Silicon Quantum Computing",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504544384",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:02.412300+00:00"
+    },
+    {
+      "title": "Category Development Manager",
+      "company": "Red Bull",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4463160700",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:02.412373+00:00"
+    },
+    {
+      "title": "Engineering Manager - Cloud Networks",
+      "company": "Xero",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4486944878",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:02.412446+00:00"
+    },
+    {
+      "title": "Clinical Research Associate II (FSP) - Sydney",
+      "company": "Fortrea",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4471859053",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:02.412520+00:00"
+    },
+    {
+      "title": "Lecturer in Classics",
+      "company": "University of Tasmania",
+      "location": "Hobart, Tasmania, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4502829874",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:02.412593+00:00"
+    },
+    {
+      "title": "Surveyor/Cadastral Surveyor",
+      "company": "RPS",
+      "location": "Mackay, Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4425578181",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:02.412667+00:00"
+    },
+    {
+      "title": "Senior Advisor-R&D",
+      "company": "Elanco",
+      "location": "Badgerys Creek, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4471452067",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:02.412907+00:00"
+    },
+    {
+      "title": "MLHD Biomedical Technician (Incentives Offered)",
+      "company": "Murrumbidgee Local Health District (MLHD)",
+      "location": "Wagga Wagga, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4501185547",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:02.413081+00:00"
+    },
+    {
+      "title": "IT Support Analyst (Level 1/2)|",
+      "company": "SustainRecruit",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4502844226",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:02.413155+00:00"
+    },
+    {
+      "title": "Software Engineering Manager",
+      "company": "Constantinople",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4454390902",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:02.413227+00:00"
+    },
+    {
+      "title": "Marine Research Technician",
+      "company": "Australian Institute of Marine Science",
       "location": "Perth, Western Australia, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4503352007",
+      "url": "https://www.linkedin.com/jobs/view/4503639050",
       "posted_date": null,
       "snippet": null,
       "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:31.640820+00:00"
+      "fetched_at": "2026-12-21T00:17:02.413307+00:00"
     },
     {
-      "title": "Electrical Engineer, Secondary Systems",
-      "company": "Aurecon",
-      "location": "Sydney, New South Wales, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4488135999",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:31.640919+00:00"
-    },
-    {
-      "title": "Sales Development Representative (Outbound)",
-      "company": "CapitalCurve Advisory",
-      "location": "Sydney, New South Wales, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4503362467",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:31.641079+00:00"
-    },
-    {
-      "title": "Enterprise Security Manager",
-      "company": "Canva",
-      "location": "Brisbane, Queensland, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4488113140",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:31.641183+00:00"
-    },
-    {
-      "title": "Principal Engineer - Civil",
-      "company": "AtkinsR\u00e9alis",
-      "location": "Brisbane, Queensland, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4434948457",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:31.641287+00:00"
-    },
-    {
-      "title": "EOI - Structural Engineering Leader",
-      "company": "WSP in Australia",
+      "title": "Chief Financial Officer",
+      "company": "Adelaide University",
       "location": "Adelaide, South Australia, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4443756376",
+      "url": "https://www.linkedin.com/jobs/view/4504393233",
       "posted_date": null,
       "snippet": null,
       "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:31.641388+00:00"
+      "fetched_at": "2026-12-21T00:17:02.413380+00:00"
     },
     {
-      "title": "Registered Nurse - Pelican Waters",
-      "company": "Regis Aged Care",
-      "location": "Pelican Waters, Queensland, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4458354842",
+      "title": "Lecturer in Accounting (Taxation)",
+      "company": "University of the Sunshine Coast",
+      "location": "Petrie, Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504549031",
       "posted_date": null,
       "snippet": null,
       "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:31.641587+00:00"
+      "fetched_at": "2026-12-21T00:17:02.413453+00:00"
     },
     {
-      "title": "Regulatory Affairs Specialist",
-      "company": "Alimentiv",
-      "location": "Perth, Western Australia, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4502048980",
+      "title": "Team Leader, Clinical Trials",
+      "company": "University of the Sunshine Coast",
+      "location": "Sunshine Coast, Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504534701",
       "posted_date": null,
       "snippet": null,
       "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:31.641694+00:00"
+      "fetched_at": "2026-12-21T00:17:02.413527+00:00"
     },
     {
-      "title": "Indigenous Outreach Coordinator (Identified)",
-      "company": "University of Sydney",
-      "location": "Sydney, New South Wales, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4502578832",
+      "title": "Fire Sprinkler Technician",
+      "company": "Amentum",
+      "location": "Alice Springs, Northern Territory, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4444982246",
       "posted_date": null,
       "snippet": null,
       "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:31.641794+00:00"
-    },
-    {
-      "title": "Regulatory Affairs Specialist",
-      "company": "Alimentiv",
-      "location": "Brisbane, Queensland, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4502067107",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:31.641900+00:00"
-    },
-    {
-      "title": "Manager - Internal Audit - Risk Consulting",
-      "company": "EY",
-      "location": "Canberra, Australian Capital Territory, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4435542007",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:31.642040+00:00"
-    },
-    {
-      "title": "Japanese Speaking Associate Analyst, Falcon Complete (\u30a2\u30bd\u30b7\u30a8\u30a4\u30c8\u30bb\u30ad\u30e5\u30ea\u30c6\u30a3\u30a2\u30ca\u30ea\u30b9\u30c8\u3001\u30ea\u30e2\u30fc\u30c8\u53ef)",
-      "company": "CrowdStrike",
-      "location": "Rockhampton Area",
-      "url": "https://www.linkedin.com/jobs/view/4477086182",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:31.642153+00:00"
-    },
-    {
-      "title": "Sr Staff Clinical Technical Program Manager, APAC",
-      "company": "Dexcom",
-      "location": "Sydney, New South Wales, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4488140240",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:31.642253+00:00"
+      "fetched_at": "2026-12-21T00:17:02.413600+00:00"
     },
     {
       "title": "Occupational Therapist",
       "company": "ORS Group",
-      "location": "Hammond Park, Western Australia, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4451635681",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:31.642352+00:00"
-    },
-    {
-      "title": "Cybersecurity Lead Investigator",
-      "company": "Microsoft",
-      "location": "Australia",
-      "url": "https://www.linkedin.com/jobs/view/4472007244",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:31.642450+00:00"
-    },
-    {
-      "title": "Manager - Business Advisory",
-      "company": "RSM Australia",
       "location": "Perth, Western Australia, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4488141106",
+      "url": "https://www.linkedin.com/jobs/view/4463322404",
       "posted_date": null,
       "snippet": null,
       "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:31.642549+00:00"
+      "fetched_at": "2026-12-21T00:17:02.413673+00:00"
+    },
+    {
+      "title": "Lecturer - Nursing",
+      "company": "CQUniversity",
+      "location": "Mackay, Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504528897",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:02.413758+00:00"
+    },
+    {
+      "title": "Accounts Payable & Receivable Manager",
+      "company": "Robert Half",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4503636082",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:02.413831+00:00"
+    },
+    {
+      "title": "Executive Manager - Tax",
+      "company": "Reo Group",
+      "location": "Eastern Creek, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4502836506",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:02.413988+00:00"
+    },
+    {
+      "title": "Registered Nurse \u2013 General Medicine",
+      "company": "Calvary Health Care",
+      "location": "Newcastle, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504548183",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:02.414063+00:00"
+    },
+    {
+      "title": "Principal Geotechnical Engineer \u2013 Team Lead",
+      "company": "ALRA | Australia\u2019s Leading Recruitment Agency",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4503629350",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:02.414147+00:00"
+    },
+    {
+      "title": "Virtual Health Clinician - Registered Nurse (Remote)",
+      "company": "Aspen Medical",
+      "location": "Canberra, Australian Capital Territory, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4453520339",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:02.414220+00:00"
+    },
+    {
+      "title": "Manager - Markets Model Risk",
+      "company": "Ethos BeathChapman",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4494072706",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:02.414292+00:00"
+    },
+    {
+      "title": "Research Associate (Level A) \u2013 Molecular Diagnostics/Biosensing Applications",
+      "company": "UNSW",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4502831761",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:02.414367+00:00"
+    },
+    {
+      "title": "Postdoctoral Fellow",
+      "company": "UNSW",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4502842407",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:02.414440+00:00"
+    },
+    {
+      "title": "Senior Robotics Engineer",
+      "company": "Anduril Industries",
+      "location": "Melbourne, Victoria, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4334774827",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:02.414512+00:00"
+    },
+    {
+      "title": "Virtual Health Clinician - Registered Nurse (Remote)",
+      "company": "Aspen Medical",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4453520335",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:02.414589+00:00"
+    },
+    {
+      "title": "Associate Environmental Scientist - Contaminated Land Management",
+      "company": "WSP in Australia",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4453611558",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:02.414664+00:00"
+    },
+    {
+      "title": "Clinical Psychologist Grade 1 & Grade 2",
+      "company": "South Metropolitan Health Service",
+      "location": "Mandurah, Western Australia, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504525321",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:02.414748+00:00"
+    },
+    {
+      "title": "Regulatory Affairs Specialist",
+      "company": "Alimentiv",
+      "location": "Adelaide, South Australia, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4502052782",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:02.414821+00:00"
+    },
+    {
+      "title": "Rehabilitation Consultant - OT, EP, Physio",
+      "company": "Arriba Group",
+      "location": "Newcastle, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504547145",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:02.414895+00:00"
+    },
+    {
+      "title": "General Manager - ICT",
+      "company": "Southern Launch",
+      "location": "Adelaide, South Australia, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4503618757",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:02.414979+00:00"
+    },
+    {
+      "title": "Facade Design Manager",
+      "company": "Supplyhaus",
+      "location": "Brisbane City, Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504388466",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:02.415052+00:00"
+    },
+    {
+      "title": "Natural Environment Supervisor",
+      "company": "Fraser Coast Regional Council",
+      "location": "Hervey Bay, Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4502828908",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:02.415125+00:00"
+    },
+    {
+      "title": "AI Governanace Specialist",
+      "company": "Emanate Technology",
+      "location": "Adelaide, South Australia, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504543399",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:02.415197+00:00"
+    },
+    {
+      "title": "Design Manager",
+      "company": "Resourceful Recruitment",
+      "location": "Brisbane, Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4503623642",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:02.415271+00:00"
+    },
+    {
+      "title": "Planner - Operations and Maintenance",
+      "company": "CSIRO",
+      "location": "Geelong, Victoria, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504543369",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:02.415348+00:00"
+    },
+    {
+      "title": "Manager, Sales Engineering (Sydney or Canberra)",
+      "company": "CrowdStrike",
+      "location": "Canberra, Australian Capital Territory, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4453025208",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:02.415422+00:00"
+    },
+    {
+      "title": "Senior Clinical Research Associate (Cell & Gene - FSP)",
+      "company": "Thermo Fisher Scientific",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4486605010",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:02.415497+00:00"
+    },
+    {
+      "title": "Senior Underwriter",
+      "company": "Kennedy Reid | Recruitment Agency",
+      "location": "Brisbane City, Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4503633187",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:02.415570+00:00"
+    },
+    {
+      "title": "Research Security Lead",
+      "company": "Swinburne University of Technology",
+      "location": "Melbourne, Victoria, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4502825915",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:02.415643+00:00"
     },
     {
       "title": "Japanese Speaking Associate Analyst, Falcon Complete (\u30a2\u30bd\u30b7\u30a8\u30a4\u30c8\u30bb\u30ad\u30e5\u30ea\u30c6\u30a3\u30a2\u30ca\u30ea\u30b9\u30c8\u3001\u30ea\u30e2\u30fc\u30c8\u53ef)",
       "company": "CrowdStrike",
-      "location": "Greater Darwin Area",
-      "url": "https://www.linkedin.com/jobs/view/4477072778",
+      "location": "Greater Adelaide Area",
+      "url": "https://www.linkedin.com/jobs/view/4477085194",
       "posted_date": null,
       "snippet": null,
       "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:31.642719+00:00"
+      "fetched_at": "2026-12-21T00:17:02.415733+00:00"
     },
     {
-      "title": "Senior Associate or Principal Hydrogeologist",
-      "company": "CMW Geosciences",
-      "location": "Perth, Western Australia, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4504191996",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:31.642824+00:00"
-    },
-    {
-      "title": "Senior Engineer Electrical | Data Centres (Sydney)",
-      "company": "ADP Consulting",
-      "location": "Sydney, New South Wales, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4504376371",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:31.643072+00:00"
-    },
-    {
-      "title": "Associate, Client Solutions (Corporate)",
-      "company": "GLG",
-      "location": "Sydney, New South Wales, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4495355778",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:31.643173+00:00"
-    },
-    {
-      "title": "Procurement Specialist",
-      "company": "Collins Aerospace",
-      "location": "Sydney, New South Wales, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4479808247",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:31.643271+00:00"
-    },
-    {
-      "title": "Territory Manager - Endoscopy VIC",
-      "company": "Stryker",
-      "location": "Melbourne, Victoria, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4495301194",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:31.643369+00:00"
-    },
-    {
-      "title": "Senior InfoSec Analyst - Vulnerability...",
-      "company": "Talent",
+      "title": "Senior Business Intelligence Analyst",
+      "company": "Department of Primary Industries (Queensland)",
       "location": "Brisbane, Queensland, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4493873835",
+      "url": "https://www.linkedin.com/jobs/view/4495557801",
       "posted_date": null,
       "snippet": null,
       "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:31.643466+00:00"
+      "fetched_at": "2026-12-21T00:17:17.809126+00:00"
     },
     {
-      "title": "Group Executive \u2013 Data & Digital, Chief Information and Technology Officer and Chief Security Officer",
-      "company": "Bureau of Meteorology",
-      "location": "Hobart, Tasmania, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4504370835",
+      "title": "Survey Interviewer",
+      "company": "Department of Agriculture and Fisheries",
+      "location": "Darwin, Northern Territory, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4502830594",
       "posted_date": null,
       "snippet": null,
       "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:31.643572+00:00"
+      "fetched_at": "2026-12-21T00:17:17.809636+00:00"
     },
     {
-      "title": "Customer Delivery Supervisor",
-      "company": "dnata",
+      "title": "Senior Aquatic Ecologist",
+      "company": "Onterris",
+      "location": "Brisbane, Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4432363116",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:17.809710+00:00"
+    },
+    {
+      "title": "Technical Support Coordinator",
+      "company": "people2people",
+      "location": "Melbourne, Victoria, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4488270854",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:17.809861+00:00"
+    },
+    {
+      "title": "Finance Business Partner, Merchandise (Beer & Pre-mixes)",
+      "company": "Dan Murphy's",
+      "location": "Richmond, Victoria, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504536660",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:17.809960+00:00"
+    },
+    {
+      "title": "Senior Consultant - Sustainability Assurance & Reporting",
+      "company": "RSM Australia",
+      "location": "Melbourne, Victoria, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504395921",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:17.810036+00:00"
+    },
+    {
+      "title": "Finance Business Partner, Merchandise (Beer)",
+      "company": "Dan Murphy's",
       "location": "Sydney, New South Wales, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4460426344",
+      "url": "https://www.linkedin.com/jobs/view/4504553050",
       "posted_date": null,
       "snippet": null,
       "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:39.751491+00:00"
+      "fetched_at": "2026-12-21T00:17:17.810112+00:00"
     },
     {
-      "title": "Chef Manager - Turramurra",
-      "company": "Southern Cross Care (NSW & ACT)",
-      "location": "Turramurra, New South Wales, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4493882018",
+      "title": "Expert Opportunity - Consumer Insights Lead ($70/hr, up to $1,400/week)",
+      "company": "Begun",
+      "location": "Australia",
+      "url": "https://www.linkedin.com/jobs/view/4453392304",
       "posted_date": null,
       "snippet": null,
       "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:39.751695+00:00"
+      "fetched_at": "2026-12-21T00:17:17.810188+00:00"
     },
     {
-      "title": "Food and Beverage Manager",
-      "company": "Crystalbrook Collection",
+      "title": "Automation & AI Specialist",
+      "company": "7-Eleven Australia",
+      "location": "Melbourne, Victoria, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4503603116",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:17.810262+00:00"
+    },
+    {
+      "title": "Senior Investigator",
+      "company": "Department of Primary Industries (Queensland)",
+      "location": "Brisbane, Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4498971981",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:17.810337+00:00"
+    },
+    {
+      "title": "Job Title",
+      "company": "Mitra PTS Testing & Inspection | NATA Certified",
+      "location": "West Gladstone, Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4503610237",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:25.896640+00:00"
+    },
+    {
+      "title": "Coal Quality Tester",
+      "company": "ALS",
+      "location": "Gladstone, Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4470118624",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:25.896750+00:00"
+    },
+    {
+      "title": "Site Engineer",
+      "company": "Duratec",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4502842469",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:25.896830+00:00"
+    },
+    {
+      "title": "Blast, Paint & Insulation Supervisor/Coordinator",
+      "company": "Monadelphous",
+      "location": "Gladstone, Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504553018",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:25.897046+00:00"
+    },
+    {
+      "title": "Site Engineer - Civil",
+      "company": "Downer",
+      "location": "Logan Central, Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504540357",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:25.897121+00:00"
+    },
+    {
+      "title": "Senior NDT Technician (Aerospace) - Amberley",
+      "company": "QinetiQ Australia",
+      "location": "Greater Brisbane Area",
+      "url": "https://www.linkedin.com/jobs/view/4248585488",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:25.897277+00:00"
+    },
+    {
+      "title": "Assessment Officer",
+      "company": "NSW Department of Customer Service",
+      "location": "Parramatta, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4503618848",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:25.897351+00:00"
+    },
+    {
+      "title": "Waterfront Engineers - (Mechanical & Electrical) - (Multiple Positions)",
+      "company": "Australian Submarine Agency",
+      "location": "Rockingham, Western Australia, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4503638103",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:25.897437+00:00"
+    },
+    {
+      "title": "Project Engineer",
+      "company": "Downer",
+      "location": "Logan Central, Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504541303",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:25.897516+00:00"
+    },
+    {
+      "title": "Defence & Maritime Engineers",
+      "company": "Coras",
+      "location": "Canberra, Australian Capital Territory, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504539450",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:25.897665+00:00"
+    },
+    {
+      "title": "TSF (Tailings Storage Facility) Construction Supervisor",
+      "company": "Glencore Australia",
+      "location": "Darwin, Northern Territory, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4496230267",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:25.897740+00:00"
+    },
+    {
+      "title": "Mission Manager",
+      "company": "Southern Launch",
       "location": "Adelaide, South Australia, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4502584338",
+      "url": "https://www.linkedin.com/jobs/view/4503632128",
       "posted_date": null,
       "snippet": null,
       "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:39.751795+00:00"
+      "fetched_at": "2026-12-21T00:17:25.897813+00:00"
     },
     {
-      "title": "Shift Supervisor Carlton",
-      "company": "Zeus Street Greek",
-      "location": "Carlton, Victoria, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4502594538",
+      "title": "Nuclear Engineer",
+      "company": "Coras",
+      "location": "Canberra, Australian Capital Territory, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504535655",
       "posted_date": null,
       "snippet": null,
       "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:39.751912+00:00"
+      "fetched_at": "2026-12-21T00:17:25.897886+00:00"
     },
     {
-      "title": "Shift Supervisor Oran Park",
-      "company": "Zeus Street Greek",
-      "location": "Oran Park, New South Wales, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4502801065",
+      "title": "Scaffold Supervisor / Coordinator",
+      "company": "Monadelphous",
+      "location": "Gladstone, Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504544286",
       "posted_date": null,
       "snippet": null,
       "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:39.752040+00:00"
+      "fetched_at": "2026-12-21T00:17:25.898049+00:00"
     },
     {
-      "title": "FIFO Utility | South Australia",
+      "title": "Quarry Production Supervisor",
+      "company": "Heidelberg Materials Australia",
+      "location": "Byford, Western Australia, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4436712110",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:25.898120+00:00"
+    },
+    {
+      "title": "Warehousing & Materials Officer | Coppabella | 9:5",
       "company": "Civeo Australia",
+      "location": "Mackay, Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4460483520",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:25.898194+00:00"
+    },
+    {
+      "title": "Supervisors - Remediation & Cathodic Protection",
+      "company": "Duratec",
+      "location": "Perth, Western Australia, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4477350486",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:25.898342+00:00"
+    },
+    {
+      "title": "Reliability, Maintenance and Assurance Engineer",
+      "company": "Talent",
+      "location": "Melbourne, Victoria, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4503634231",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:25.898423+00:00"
+    },
+    {
+      "title": "Quality & Safeguarding Practitioner",
+      "company": "Keystone Incorporated",
+      "location": "Melbourne, Victoria, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4485176777",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:25.898496+00:00"
+    },
+    {
+      "title": "Project Engineer",
+      "company": "Georgiou",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504549261",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:25.898569+00:00"
+    },
+    {
+      "title": "Senior Project Coordinator",
+      "company": "Bluestone Recruitment",
+      "location": "Melbourne, Victoria, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4502814538",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:25.898645+00:00"
+    },
+    {
+      "title": "Integration and Yield Engineer, Manufacturing Engineering",
+      "company": "Silicon Quantum Computing",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4500081530",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:25.898722+00:00"
+    },
+    {
+      "title": "Mining Engineer - Projects",
+      "company": "Aeris Resources Limited",
+      "location": "Cracow, Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504507404",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:25.898829+00:00"
+    },
+    {
+      "title": "Marine Officer Grade 3 - Noosa Role",
+      "company": "Department of Transport and Main Roads",
+      "location": "Sunshine Coast, Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504532110",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:25.898904+00:00"
+    },
+    {
+      "title": "Insurance Building Supervisor / Estimator",
+      "company": "Intro Recruitment Solutions",
+      "location": "Gold Coast, Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504500391",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:25.899062+00:00"
+    },
+    {
+      "title": "Sea Logistics Import/Export Operator",
+      "company": "Kuehne+Nagel",
+      "location": "Melbourne, Victoria, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4454006319",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:25.899136+00:00"
+    },
+    {
+      "title": "Electrical Project Engineer",
+      "company": "Ventia",
+      "location": "West End, Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4499813173",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:25.899208+00:00"
+    },
+    {
+      "title": "Facade Project Manager",
+      "company": "Supplyhaus",
+      "location": "Brisbane City, Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504398079",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:25.899402+00:00"
+    },
+    {
+      "title": "Quality Manager",
+      "company": "Arcadis",
+      "location": "Brisbane, Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4451241417",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:25.899475+00:00"
+    },
+    {
+      "title": "Maritime Engineer",
+      "company": "Serco",
+      "location": "Elizabeth Bay, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4461745944",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:25.899547+00:00"
+    },
+    {
+      "title": "Project Manager",
+      "company": "Southern Launch",
       "location": "Adelaide, South Australia, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4480333866",
+      "url": "https://www.linkedin.com/jobs/view/4503628272",
       "posted_date": null,
       "snippet": null,
       "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:39.752142+00:00"
+      "fetched_at": "2026-12-21T00:17:25.899619+00:00"
     },
     {
-      "title": "Food & Beverage Team Leader",
-      "company": "Hilton",
-      "location": "Darwin City, Northern Territory, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4495814234",
+      "title": "Procurement Coordinator",
+      "company": "Jobs in Council",
+      "location": "Warrnambool, Victoria, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4502838430",
       "posted_date": null,
       "snippet": null,
       "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:39.752243+00:00"
-    },
-    {
-      "title": "Facilities Manager",
-      "company": "Mars",
-      "location": "Wyong, New South Wales, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4477364383",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:39.752348+00:00"
-    },
-    {
-      "title": "Assistant Restaurant Manager",
-      "company": "El Jannah",
-      "location": "Maroubra, New South Wales, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4495896895",
-      "posted_date": null,
-      "snippet": null,
-      "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:39.752466+00:00"
+      "fetched_at": "2026-12-21T00:17:25.899692+00:00"
     },
     {
       "title": "Operations Manager - Brisbane Hub",
       "company": "Bureau of Meteorology",
       "location": "Brisbane, Queensland, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4504387090",
+      "url": "https://www.linkedin.com/jobs/view/4504537484",
       "posted_date": null,
       "snippet": null,
       "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:39.752567+00:00"
+      "fetched_at": "2026-12-21T00:17:25.899764+00:00"
     },
     {
-      "title": "Restaurant Supervisor Armstrong Creek, VIC",
-      "company": "Mad Mex",
-      "location": "Charles Sturt University, New South Wales, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4502599219",
+      "title": "CIVIL FOREMAN",
+      "company": "Convil Group",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4503604418",
       "posted_date": null,
       "snippet": null,
       "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:39.752668+00:00"
+      "fetched_at": "2026-12-21T00:17:25.899836+00:00"
     },
     {
-      "title": "Shift Leader Guzman Y Gomez Maryborough",
+      "title": "Equipment & Logistics Supervisor",
+      "company": "dnata",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4462768670",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:25.899912+00:00"
+    },
+    {
+      "title": "Senior Test Consultant (Contract) \u2013 New Energy Platform Launch",
+      "company": "TTC Global",
+      "location": "Melbourne, Victoria, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504544300",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:25.900002+00:00"
+    },
+    {
+      "title": "Facilities Manager",
+      "company": "CBRE Asia Pacific",
+      "location": "Melbourne, Victoria, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4503605235",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:25.900148+00:00"
+    },
+    {
+      "title": "Senior Project Engineer (Civil)",
+      "company": "Snowy Hydro",
+      "location": "Cooma, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4502846141",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:25.900222+00:00"
+    },
+    {
+      "title": "Senior Advisor, Environmental",
+      "company": "ACCIONA",
+      "location": "Brisbane, Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504551090",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:25.900296+00:00"
+    },
+    {
+      "title": "Project Management, Scheduling, Support, Costing - Expressions of Interest",
+      "company": "QinetiQ Australia",
+      "location": "Canberra, Australian Capital Territory, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4376959713",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:25.900375+00:00"
+    },
+    {
+      "title": "Project Engineer",
+      "company": "Downer",
+      "location": "Adelaide, South Australia, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504540456",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:25.900463+00:00"
+    },
+    {
+      "title": "Supervisor",
+      "company": "Downer",
+      "location": "Melbourne, Victoria, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504544369",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:25.900536+00:00"
+    },
+    {
+      "title": "Sample Receipt and Logistics Officer",
+      "company": "ALS",
+      "location": "Kirwan, Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4502825979",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:25.900609+00:00"
+    },
+    {
+      "title": "Electrical & Controls Engineer",
+      "company": "Southern Launch",
+      "location": "Adelaide, South Australia, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4503614905",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:25.900681+00:00"
+    },
+    {
+      "title": "Systems Engineer",
+      "company": "Southern Launch",
+      "location": "Adelaide, South Australia, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4503619723",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:25.900753+00:00"
+    },
+    {
+      "title": "Senior Sustainability and Environment Advisor",
+      "company": "Downer",
+      "location": "Wagga Wagga, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504547257",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:25.900825+00:00"
+    },
+    {
+      "title": "Systems Engineering Lead",
+      "company": "Southern Launch",
+      "location": "Adelaide, South Australia, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4503614924",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:25.900897+00:00"
+    },
+    {
+      "title": "Project Manager (Mission Systems)",
+      "company": "Southern Launch",
+      "location": "Adelaide, South Australia, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4503617782",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:25.900982+00:00"
+    },
+    {
+      "title": "Coal Quality Tester",
+      "company": "ALS",
+      "location": "Gladstone, Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4459977302",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:25.901053+00:00"
+    },
+    {
+      "title": "Senior Release Quality Engineer",
+      "company": "TechnologyOne",
+      "location": "Brisbane, Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504534370",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:34.104689+00:00"
+    },
+    {
+      "title": "Java SDET",
+      "company": "Balance Recruitment and Balance Consulting",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4503616895",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:34.104799+00:00"
+    },
+    {
+      "title": "Java Software Engineer",
+      "company": "Balance Recruitment and Balance Consulting",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4503639027",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:34.104971+00:00"
+    },
+    {
+      "title": "Coordinator - Curriculum Data Management",
+      "company": "University of the Sunshine Coast",
+      "location": "Mons, Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504532794",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:34.105745+00:00"
+    },
+    {
+      "title": "Project Management Officer",
+      "company": "Whizdom",
+      "location": "Canberra, Australian Capital Territory, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4503617741",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:34.105983+00:00"
+    },
+    {
+      "title": "Systems Assurance Auditor, Systems Assurance Cyber & Data",
+      "company": "Audit Office of New South Wales",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4503624566",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:34.106207+00:00"
+    },
+    {
+      "title": "2027 DXC Technology Graduate Program Australia",
+      "company": "DXC Technology",
+      "location": "Macquarie Park, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4415607748",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:34.106439+00:00"
+    },
+    {
+      "title": "Systems Safety Engineer",
+      "company": "KBR, Inc.",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4435520078",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:34.106805+00:00"
+    },
+    {
+      "title": "Member of Deployment Staff",
+      "company": "Factory",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4488476912",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:34.107418+00:00"
+    },
+    {
+      "title": "Applications Delivery Specialist - Engineering or Corporate Systems (2 x roles available)",
+      "company": "KBR, Inc.",
+      "location": "Canberra, Australian Capital Territory, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4454010737",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:34.107643+00:00"
+    },
+    {
+      "title": "Data Governance Senior Analyst",
+      "company": "Macquarie Group",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4502838545",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:34.107789+00:00"
+    },
+    {
+      "title": "Outfitting Engineer",
+      "company": "Amentum",
+      "location": "Canberra, Australian Capital Territory, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4463327043",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:34.107951+00:00"
+    },
+    {
+      "title": "Outfitting Engineer",
+      "company": "Talent",
+      "location": "Canberra, Australian Capital Territory, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4502803799",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:34.108177+00:00"
+    },
+    {
+      "title": "Assistant Director Risk and Audit",
+      "company": "Department of Education and Training",
+      "location": "Darwin, Northern Territory, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504513923",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:34.108251+00:00"
+    },
+    {
+      "title": ".NET Senior software engineer (Contract) | Australia",
+      "company": "Avigma Tech LLC",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4503604524",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:34.108559+00:00"
+    },
+    {
+      "title": "HCM EC (Employee Central) Consultant",
+      "company": "BURGEON IT SERVICES",
+      "location": "Melbourne, Victoria, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4502831858",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:34.108633+00:00"
+    },
+    {
+      "title": "Investment Operations Specialist",
+      "company": "Frontier Advisors",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4503620682",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:34.108782+00:00"
+    },
+    {
+      "title": "Mid-Level Implementation Consultant (m/f/d)",
+      "company": "SOFICO",
+      "location": "Macquarie Park, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4435525176",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:34.108863+00:00"
+    },
+    {
+      "title": "Operations Consultant",
+      "company": "Department of Education and Training",
+      "location": "Darwin, Northern Territory, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504511890",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:34.109217+00:00"
+    },
+    {
+      "title": "Food & Beverage Supervisor",
+      "company": "Langham Hospitality Group",
+      "location": "Gold Coast, Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4502821647",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:57.823466+00:00"
+    },
+    {
+      "title": "Shift Manager",
+      "company": "El Jannah",
+      "location": "Oakhurst, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4480369733",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:57.823546+00:00"
+    },
+    {
+      "title": "Catering Operations Coordinator",
+      "company": "dnata",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4470142045",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:57.823625+00:00"
+    },
+    {
+      "title": "Shift Supervisor Waverley",
+      "company": "Zeus Street Greek",
+      "location": "Waverley, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4502828576",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:57.823698+00:00"
+    },
+    {
+      "title": "Shift Supervisor Currambine",
+      "company": "Zeus Street Greek",
+      "location": "Currambine, Western Australia, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4502832482",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:57.823772+00:00"
+    },
+    {
+      "title": "Assistant Restaurant Manager",
+      "company": "Grill'd",
+      "location": "Camp Hill, Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4460494362",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:57.823901+00:00"
+    },
+    {
+      "title": "Full Time Shift Leader - Australia Square",
       "company": "Guzman y Gomez Mexican Kitchen",
-      "location": "Maryborough, Queensland, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4503329961",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4501688121",
       "posted_date": null,
       "snippet": null,
       "source": "linkedin",
-      "fetched_at": "2026-12-20T00:17:39.752886+00:00"
+      "fetched_at": "2026-12-21T00:17:57.824104+00:00"
+    },
+    {
+      "title": "Restaurant Supervisor Parkmore",
+      "company": "Mad Mex",
+      "location": "Keysborough, Victoria, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4502819949",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:57.824251+00:00"
+    },
+    {
+      "title": "Restaurant Supervisor Marketown",
+      "company": "Mad Mex",
+      "location": "Newcastle West, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4502821900",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:57.824540+00:00"
+    },
+    {
+      "title": "New Grill'd Drive-Thru - Seeking Managers!",
+      "company": "Grill'd",
+      "location": "Launceston, Tasmania, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4461152040",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:57.824693+00:00"
+    },
+    {
+      "title": "Vegetation Management Coordinator (NAM)",
+      "company": "Ventia",
+      "location": "Cremorne, Victoria, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4499073127",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:57.824842+00:00"
+    },
+    {
+      "title": "Shift Leader - Part Time",
+      "company": "Guzman y Gomez Mexican Kitchen",
+      "location": "Murrumba Downs, Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4502842491",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:57.824916+00:00"
+    },
+    {
+      "title": "Venue Supervisor - Halekulani Bowling Club Budgewoi, NSW",
+      "company": "Mounties Group",
+      "location": "Budgewoi, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4502836200",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:57.825059+00:00"
+    },
+    {
+      "title": "Duty Manager - Gladstone",
+      "company": "ALDI Stores Australia",
+      "location": "West Gladstone, Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4469108801",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:57.825214+00:00"
+    },
+    {
+      "title": "Ranger",
+      "company": "Jobs in Council",
+      "location": "Forbes, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4502847034",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:57.825288+00:00"
+    },
+    {
+      "title": "Center Chef- Early Childhood Education and Care",
+      "company": "Roxby Downs Child Care Centre",
+      "location": "Roxby Downs, South Australia, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4500103778",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:57.825365+00:00"
+    },
+    {
+      "title": "Driver Trainer - Expression of Interest",
+      "company": "ALDI Stores Australia",
+      "location": "Dandenong South, Victoria, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504549051",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:57.825518+00:00"
+    },
+    {
+      "title": "Restaurant Manager",
+      "company": "El Jannah",
+      "location": "Rozelle, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504399151",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:57.825590+00:00"
+    },
+    {
+      "title": "NEW GRILL'D RESTAURANT - SEEKING MANAGERS",
+      "company": "Grill'd",
+      "location": "Brisbane City, Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4461150060",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:17:57.825811+00:00"
+    },
+    {
+      "title": "SQL / Software Engineer",
+      "company": "tekFinder",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4503616761",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:05.886570+00:00"
+    },
+    {
+      "title": "Data Insights Manager",
+      "company": "Talent",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4502803798",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:05.886646+00:00"
+    },
+    {
+      "title": "Senior AI Engineer - South Bank, QLD",
+      "company": "Flight Centre Travel Group",
+      "location": "Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504533836",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:05.887203+00:00"
+    },
+    {
+      "title": "Senior Principal Engineer - Product Engineering",
+      "company": "Pepperstone",
+      "location": "Melbourne, Victoria, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4496077146",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:05.887352+00:00"
+    },
+    {
+      "title": "Senior AI Product Engineer",
+      "company": "CreditorWatch",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4499214463",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:05.887426+00:00"
+    },
+    {
+      "title": "Technology, Data & AI - Financial Crime Consulting",
+      "company": "Ashurst Perkins Coie",
+      "location": "Melbourne, Victoria, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4470131509",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:05.887577+00:00"
+    },
+    {
+      "title": "Senior Software Engineer (Backend)",
+      "company": "CreditorWatch",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4499212539",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:05.887652+00:00"
+    },
+    {
+      "title": "Technology, Data & AI - Financial Crime Consulting",
+      "company": "Ashurst Perkins Coie",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4470137143",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:05.887804+00:00"
+    },
+    {
+      "title": "Technical Applications Specialist \u2013 Industrial (GT & MS)",
+      "company": "Thermo Fisher Scientific",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4502825270",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:05.887894+00:00"
+    },
+    {
+      "title": "2027 Graduate Program - Technology (Service Desk)",
+      "company": "KordaMentha",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4502838512",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:05.888072+00:00"
+    },
+    {
+      "title": "Data Governance Lead (3-month contract)",
+      "company": "Flybuys",
+      "location": "Melbourne, Victoria, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4503631289",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:05.888297+00:00"
+    },
+    {
+      "title": "Maintenance Fitter",
+      "company": "Bega Group",
+      "location": "Crestmead, Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504390672",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:05.888372+00:00"
+    },
+    {
+      "title": "Group Executive \u2013 Data & Digital, Chief Information and Technology Officer and Chief Security Officer",
+      "company": "Bureau of Meteorology",
+      "location": "Melbourne, Victoria, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504543225",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:05.888531+00:00"
+    },
+    {
+      "title": "Manager, Operations",
+      "company": "Future Fund",
+      "location": "Melbourne, Victoria, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504544338",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:05.888604+00:00"
+    },
+    {
+      "title": "Group Executive \u2013 Data & Digital, Chief Information and Technology Officer and Chief Security Officer",
+      "company": "Bureau of Meteorology",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504540391",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:05.888680+00:00"
+    },
+    {
+      "title": "Client Services Platform Engineering Lead",
+      "company": "Macquarie Group",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4502840561",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:05.888913+00:00"
+    },
+    {
+      "title": "Technical Support Engineer",
+      "company": "Corroboree Talent",
+      "location": "Canberra, Australian Capital Territory, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504546246",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:05.889017+00:00"
+    },
+    {
+      "title": "Senior Backend Engineer",
+      "company": "Blinq",
+      "location": "Melbourne, Victoria, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4499582649",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:05.889163+00:00"
+    },
+    {
+      "title": "Service Technician - QLD",
+      "company": "Fisher & Paykel Appliances",
+      "location": "Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4480127789",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:05.889237+00:00"
+    },
+    {
+      "title": "Service Technician - Electrical and/or Gas",
+      "company": "Total Commercial Equipment",
+      "location": "Adelaide, South Australia, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4503630331",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:05.889383+00:00"
+    },
+    {
+      "title": "Software Engineers, ICT Architects & MBSE Specialists",
+      "company": "Coras",
+      "location": "Canberra, Australian Capital Territory, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504534620",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:05.889456+00:00"
+    },
+    {
+      "title": "Senior Backend Engineer",
+      "company": "Blinq",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4502801828",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:05.889530+00:00"
+    },
+    {
+      "title": "Platform Engineer",
+      "company": "Whizdom",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4497137173",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:05.889607+00:00"
+    },
+    {
+      "title": "Product Content Coordinator",
+      "company": "Spotlight Ltd",
+      "location": "South Melbourne, Victoria, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4502827873",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:05.889689+00:00"
+    },
+    {
+      "title": "Senior Cloud Engineer",
+      "company": "Talenza",
+      "location": "Melbourne, Victoria, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4502827941",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:05.889765+00:00"
+    },
+    {
+      "title": "Maintenance Fitter",
+      "company": "George Weston Foods",
+      "location": "Castlemaine, Victoria, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504540467",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:05.889946+00:00"
+    },
+    {
+      "title": "Superintendent - Metallurgy | PNG Expat | 4 Weeks on/4 Weeks off",
+      "company": "K92 Mining Inc.",
+      "location": "Brisbane, Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4502826947",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:05.890098+00:00"
+    },
+    {
+      "title": "IT Intern",
+      "company": "Help at Hand Support Services",
+      "location": "Bundoora, Victoria, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504541479",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:05.890172+00:00"
+    },
+    {
+      "title": "Resource Librarian",
+      "company": "CQUniversity",
+      "location": "Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504535510",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:05.890245+00:00"
+    },
+    {
+      "title": "Sound Supervisor",
+      "company": "Sydney Opera House",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4503615924",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:05.890545+00:00"
+    },
+    {
+      "title": "Full Stack Developer (Python/Django)",
+      "company": "Robert Half",
+      "location": "Fortitude Valley, Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4503634209",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:05.890692+00:00"
+    },
+    {
+      "title": "Allied Health Professional Fixed-term and Casual Employment Register (2026-2028)",
+      "company": "Department of Health, Tasmania",
+      "location": "Greater Perth Area",
+      "url": "https://www.linkedin.com/jobs/view/4431966555",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:13.639373+00:00"
+    },
+    {
+      "title": "Allied Health Professional 'A' Fixed-term and Casual Employment Register (2026-2028)",
+      "company": "Department of Health, Tasmania",
+      "location": "Greater Perth Area",
+      "url": "https://www.linkedin.com/jobs/view/4432328336",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:13.639482+00:00"
+    },
+    {
+      "title": "Aboriginal and Torres Strait Islander Peoples Career Register",
+      "company": "CSIRO",
+      "location": "Adelaide, South Australia, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4434980697",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:13.639973+00:00"
+    },
+    {
+      "title": "Urban Greening and Natural Areas Planner",
+      "company": "Ipswich City Council",
+      "location": "Ipswich, Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504534769",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:13.640123+00:00"
+    },
+    {
+      "title": "PhD Stipend Scholarship \u2013 School of Primary and Allied Health Care, Monash University (Human-Animal Interactions)",
+      "company": "Monash University",
+      "location": "Melbourne, Victoria, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4417028445",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:13.640205+00:00"
+    },
+    {
+      "title": "Product Manager",
+      "company": "Qantas",
+      "location": "Adelaide, South Australia, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504529837",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:21.740553+00:00"
+    },
+    {
+      "title": "Technical Business Development, JBS + Prosafe - Greystanes NSW",
+      "company": "Blackwoods",
+      "location": "Greystanes, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4471892404",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:21.740652+00:00"
+    },
+    {
+      "title": "Strategic Project Enablement Manager",
+      "company": "University of Sydney",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4502828839",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:21.740875+00:00"
+    },
+    {
+      "title": "Product Specialist Laboratory Plastics Essentials and Liquid handling automation NSW",
+      "company": "Thermo Fisher Scientific",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4502822477",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:21.740971+00:00"
+    },
+    {
+      "title": "Product Manager",
+      "company": "CreditorWatch",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4499202791",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:21.741340+00:00"
+    },
+    {
+      "title": "Product & Business Development Manager",
+      "company": "Convene",
+      "location": "Austral, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4503385757",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:21.741412+00:00"
+    },
+    {
+      "title": "Senior Product Manager",
+      "company": "Blinq",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4502811457",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:21.741557+00:00"
+    },
+    {
+      "title": "Integrated Platform Performance Lead",
+      "company": "Australian Submarine Agency",
+      "location": "Port Adelaide, South Australia, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4503638045",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:21.742098+00:00"
+    },
+    {
+      "title": "Hydrodynamics Engineer",
+      "company": "Australian Submarine Agency",
+      "location": "Port Adelaide, South Australia, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4503628322",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:21.742171+00:00"
+    },
+    {
+      "title": "Product Manager",
+      "company": "OneMD",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4503614963",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:21.742244+00:00"
+    },
+    {
+      "title": "Multiple Senior Full-stack .NET and C# AI Engineers",
+      "company": "Velan Consulting Pty Ltd",
+      "location": "Australia",
+      "url": "https://www.linkedin.com/jobs/view/4501149139",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:21.742627+00:00"
+    },
+    {
+      "title": "Senior Manager Airport & Traveller Technology",
+      "company": "Melbourne Airport",
+      "location": "Melbourne, Victoria, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4495561571",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:21.742775+00:00"
+    },
+    {
+      "title": "SAP PP/PPDS/QM Lead Consultant",
+      "company": "Capgemini",
+      "location": "Adelaide, South Australia, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504522033",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:21.742848+00:00"
+    },
+    {
+      "title": "Research Associate (Level A) \u2013 Molecular Diagnostics/Biosensing Applications",
+      "company": "UNSW",
+      "location": "Canberra, Australian Capital Territory, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4502846090",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:21.743037+00:00"
+    },
+    {
+      "title": "Integrated Platform Performance Lead",
+      "company": "Australian Submarine Agency",
+      "location": "Rockingham, Western Australia, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4503620727",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:21.743404+00:00"
+    },
+    {
+      "title": "Hydrodynamics Engineer",
+      "company": "Australian Submarine Agency",
+      "location": "Melbourne, Victoria, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4503625409",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:21.743478+00:00"
+    },
+    {
+      "title": "Integrated Platform Performance Lead",
+      "company": "Australian Submarine Agency",
+      "location": "Majura, Australian Capital Territory, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4503618790",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:21.743553+00:00"
+    },
+    {
+      "title": "Integrated Platform Performance Lead",
+      "company": "Australian Submarine Agency",
+      "location": "Melbourne, Victoria, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4503630244",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:21.743638+00:00"
+    },
+    {
+      "title": "Maintenance Electrician",
+      "company": "George Weston Foods",
+      "location": "Castlemaine, Victoria, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504547293",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:37.581165+00:00"
+    },
+    {
+      "title": "Fire Assay Weigher",
+      "company": "ALS",
+      "location": "Malaga, Western Australia, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4470123511",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:37.581239+00:00"
+    },
+    {
+      "title": "Chief Financial Officer -  Property Development and Investment",
+      "company": "Fulcrum",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4503616768",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:45.765581+00:00"
+    },
+    {
+      "title": "Medical Affairs Clinician - AU",
+      "company": "Evolus",
+      "location": "Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504532816",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:45.765733+00:00"
+    },
+    {
+      "title": "Jo Malone London - Storyteller - Armadale - PPT",
+      "company": "The Est\u00e9e Lauder Companies Inc.",
+      "location": "Armadale, Victoria, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4503374078",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:45.766104+00:00"
+    },
+    {
+      "title": "Showroom Consultant",
+      "company": "Aidacare Pty Ltd",
+      "location": "Braybrook, Victoria, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4452439748",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:45.766180+00:00"
+    },
+    {
+      "title": "Start Up Lead APAC",
+      "company": "Precision For Medicine",
+      "location": "Australia",
+      "url": "https://www.linkedin.com/jobs/view/4452782214",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:45.766255+00:00"
+    },
+    {
+      "title": "Principal Policy Officer",
+      "company": "NT Department of Treasury and Finance",
+      "location": "Darwin, Northern Territory, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4502825641",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:45.766349+00:00"
+    },
+    {
+      "title": "CPAP Therapy Consultant / Home Healthcare Technician",
+      "company": "Air Liquide Healthcare",
+      "location": "Launceston, Tasmania, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4482021896",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:45.766424+00:00"
+    },
+    {
+      "title": "Expert Opportunity - Head of Transaction Services ($100/hr, up to $2,000/week)",
+      "company": "Begun",
+      "location": "Australia",
+      "url": "https://www.linkedin.com/jobs/view/4453395104",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:45.766573+00:00"
+    },
+    {
+      "title": "Bartender",
+      "company": "Mondrian Gold Coast",
+      "location": "Miami, Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4502827971",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:45.766646+00:00"
+    },
+    {
+      "title": "Expert Opportunity - Professor of Practice ($80/hr, up to $1,600/week)",
+      "company": "Begun",
+      "location": "Australia",
+      "url": "https://www.linkedin.com/jobs/view/4453394198",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:45.767043+00:00"
+    },
+    {
+      "title": "Sales Enablement Manager",
+      "company": "CreditorWatch",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4502600602",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:45.767116+00:00"
+    },
+    {
+      "title": "Manager, Professional Capability Development",
+      "company": "Clayton Utz",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4460796944",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:45.767356+00:00"
+    },
+    {
+      "title": "Senior Consultant",
+      "company": "Tranzformd",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4502828920",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:45.767429+00:00"
+    },
+    {
+      "title": "Solution Engineer",
+      "company": "Global-e",
+      "location": "Melbourne, Victoria, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4495512708",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:45.767502+00:00"
+    },
+    {
+      "title": "Multi Channel Manager - North West Victoria + South Australia, Australia",
+      "company": "Evolus",
+      "location": "Melbourne, Victoria, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504538504",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:45.767722+00:00"
+    },
+    {
+      "title": "Teacher Fitting and Machining - Alanvale",
+      "company": "TasTAFE",
+      "location": "Trevallyn, Tasmania, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504546273",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:45.767870+00:00"
+    },
+    {
+      "title": "Managing Director | New York | Sydney | Melbourne",
+      "company": "RIVEX Advisory",
+      "location": "Melbourne, Victoria, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4503623525",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:45.768031+00:00"
+    },
+    {
+      "title": "Pharmacist - Chemist Warehouse Mudgee",
+      "company": "Chemist Warehouse",
+      "location": "Mudgee, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4503630290",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:45.768350+00:00"
+    },
+    {
+      "title": "TAFE Teacher / Tutor - Training and Assessment",
+      "company": "CQUniversity",
+      "location": "Rockhampton, Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4471833391",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:45.768644+00:00"
+    },
+    {
+      "title": "Solutions Consultant",
+      "company": "CMSN Group Pty Ltd",
+      "location": "Greater Sydney Area",
+      "url": "https://www.linkedin.com/jobs/view/4503620150",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:45.768792+00:00"
+    },
+    {
+      "title": "Showroom Sales Consultant - Indooroopilly",
+      "company": "Reece Group",
+      "location": "Indooroopilly, Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4429745266",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:45.768865+00:00"
+    },
+    {
+      "title": "Product Manager",
+      "company": "Matrix Education",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4503390705",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:45.768955+00:00"
+    },
+    {
+      "title": "Rehabilitation Consultant",
+      "company": "APM WorkCare",
+      "location": "Gladstone, Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4441505065",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:45.769029+00:00"
+    },
+    {
+      "title": "TAFE Teacher / Tutor - Project Management",
+      "company": "CQUniversity",
+      "location": "Rockhampton, Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4471846068",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:45.769247+00:00"
+    },
+    {
+      "title": "Start Up Lead APAC",
+      "company": "Precision Medicine Group",
+      "location": "Australia",
+      "url": "https://www.linkedin.com/jobs/view/4452783085",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:45.769334+00:00"
+    },
+    {
+      "title": "IT Training & Change Manager",
+      "company": "Norton Rose Fulbright",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4497505214",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:45.769407+00:00"
+    },
+    {
+      "title": "NES Consultant",
+      "company": "Altius",
+      "location": "Carlton, Victoria, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504535779",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:45.769555+00:00"
+    },
+    {
+      "title": "NSW Key Account Manager - Sanulac",
+      "company": "Lactalis Australia",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4503627416",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:53.590685+00:00"
+    },
+    {
+      "title": "Lecturer in Agricultural Science and Data Analytics",
+      "company": "University of Melbourne",
+      "location": "Parkville, Victoria, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4503623710",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:53.590760+00:00"
+    },
+    {
+      "title": "Sales Specialist \u2013 GET",
+      "company": "Sandvik",
+      "location": "Brisbane, Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4502834436",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:53.591240+00:00"
+    },
+    {
+      "title": "Agribusiness Relationship Executive - Brisbane",
+      "company": "BOQ Group",
+      "location": "Brisbane, Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4470075755",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:53.591314+00:00"
+    },
+    {
+      "title": "Field Service Technician",
+      "company": "Weir Minerals",
+      "location": "Perth, Western Australia, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4460459848",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:53.591462+00:00"
+    },
+    {
+      "title": "Field Service Technician",
+      "company": "Weir Minerals",
+      "location": "Wingfield, South Australia, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4460453854",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:53.591535+00:00"
+    },
+    {
+      "title": "Project Manager (Conservation & Natural Capital)",
+      "company": "Brontide Conservation",
+      "location": "New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4503376851",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:53.591759+00:00"
+    },
+    {
+      "title": "Field Service Technician",
+      "company": "Weir Minerals",
+      "location": "Bohle, Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4460449873",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:18:53.591912+00:00"
+    },
+    {
+      "title": "Senior Commercial Finance Manager",
+      "company": "ELMO Software",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4503632282",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:19:01.629400+00:00"
+    },
+    {
+      "title": "Supply Chain Accounting Manager",
+      "company": "BAE Systems Australia",
+      "location": "Osborne, South Australia, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504536685",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:19:01.629476+00:00"
+    },
+    {
+      "title": "Junior Planner - Jacqui E",
+      "company": "MYER",
+      "location": "South Melbourne, Victoria, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4503628432",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:19:01.629627+00:00"
+    },
+    {
+      "title": "Export Controls Officer",
+      "company": "Talent",
+      "location": "Adelaide, South Australia, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4503635208",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:19:01.629701+00:00"
+    },
+    {
+      "title": "Project Controller",
+      "company": "Boral",
+      "location": "Berrima, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504552104",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:19:01.629776+00:00"
+    },
+    {
+      "title": "Group Finance Manager - ASX",
+      "company": "Perigon Group",
+      "location": "Ryde, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4497109442",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:19:01.629851+00:00"
+    },
+    {
+      "title": "Sales Support / Contract Management / Billing / Administration",
+      "company": "Viatek Group",
+      "location": "Adelaide, South Australia, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504545294",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:19:01.629946+00:00"
+    },
+    {
+      "title": "Fund Operations Manager",
+      "company": "Netwealth - See Wealth Differently (ASX:NWL)",
+      "location": "Melbourne, Victoria, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4486979217",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:19:01.630183+00:00"
+    },
+    {
+      "title": "Manager Commercial Marketing - Performance",
+      "company": "PUMA Group",
+      "location": "Cremorne, Victoria, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4480541277",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:19:01.630404+00:00"
+    },
+    {
+      "title": "Ecommerce Trade Specialist",
+      "company": "Adore Beauty Group",
+      "location": "Melbourne, Victoria, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4503611983",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:19:01.630479+00:00"
+    },
+    {
+      "title": "Project Support Coordinator",
+      "company": "DTN",
+      "location": "Osborne Park, Western Australia, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4486281679",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:19:01.630552+00:00"
+    },
+    {
+      "title": "Product Marketing Manager",
+      "company": "CreditorWatch",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4501069985",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:19:01.630626+00:00"
+    },
+    {
+      "title": "Maintenance Project Planner",
+      "company": "Ventia",
+      "location": "Dayton, Western Australia, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4498072442",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:19:01.630706+00:00"
+    },
+    {
+      "title": "Custody Operations - Client Facing Associate",
+      "company": "JPMorganChase",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4472073974",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:19:01.630781+00:00"
+    },
+    {
+      "title": "Securities Services Operations - Financial Reporting - Client Tax Associate",
+      "company": "JPMorganChase",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4488187446",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:19:01.630859+00:00"
+    },
+    {
+      "title": "Associate",
+      "company": "SS&C Technologies",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4471485866",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:19:01.630946+00:00"
+    },
+    {
+      "title": "Head of Financial Planning & Analysis - Group",
+      "company": "Bolton Clarke",
+      "location": "Brisbane, Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504542366",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:19:01.631020+00:00"
+    },
+    {
+      "title": "Senior Contract Manager, Technology",
+      "company": "Bupa Australia",
+      "location": "Greater Sydney Area",
+      "url": "https://www.linkedin.com/jobs/view/4502086722",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:19:01.631111+00:00"
+    },
+    {
+      "title": "Maritime Administrator",
+      "company": "DNV",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4477079616",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:19:01.631333+00:00"
+    },
+    {
+      "title": "Competitions Administration & Service Assistants Maximum Term Contract",
+      "company": "Royal Agricultural Society of NSW",
+      "location": "Sydney Olympic Park, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4502825610",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:19:01.631408+00:00"
+    },
+    {
+      "title": "Australia Marketing Associate (Contract)",
+      "company": "Coalition, Inc.",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4471683466",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:19:01.631481+00:00"
+    },
+    {
+      "title": "Project Coordinator",
+      "company": "Southern Launch",
+      "location": "Adelaide, South Australia, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4503630209",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:19:01.631629+00:00"
+    },
+    {
+      "title": "Senior Planner",
+      "company": "UGL",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504547148",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:19:01.631963+00:00"
+    },
+    {
+      "title": "Contracts and Procurement Officer",
+      "company": "Veolia | Australia & New Zealand",
+      "location": "Coolangatta, Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504548182",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:19:01.632040+00:00"
+    },
+    {
+      "title": "QASN 2027 Executive Member (Volunteer)",
+      "company": "QUT African Students Network",
+      "location": "Brisbane, Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4499359056",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:19:01.632199+00:00"
+    },
+    {
+      "title": "Contracts and Procurement Officer",
+      "company": "Veolia | Australia & New Zealand",
+      "location": "Gold Coast",
+      "url": "https://www.linkedin.com/jobs/view/4503639008",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:19:01.632273+00:00"
+    },
+    {
+      "title": "Consultant, Intl Cash Mgmt",
+      "company": "Northern Trust",
+      "location": "Melbourne, Victoria, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4494278839",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:19:01.632349+00:00"
+    },
+    {
+      "title": "Senior Financial Analyst",
+      "company": "Reo Group",
+      "location": "Parramatta, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4502829859",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:19:01.632422+00:00"
+    },
+    {
+      "title": "Senior Legal Counsel",
+      "company": "KBR, Inc.",
+      "location": "Melbourne, Victoria, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4436486371",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:19:01.632495+00:00"
+    },
+    {
+      "title": "Senior Contract Administrator",
+      "company": "Gough Recruitment",
+      "location": "Melbourne, Victoria, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4503632125",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:19:01.632568+00:00"
+    },
+    {
+      "title": "Loan Verification Officer - CarStart - South Brisbane",
+      "company": "Credit Corp",
+      "location": "South Brisbane, Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4502836599",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:19:01.632642+00:00"
+    },
+    {
+      "title": "Manager Integrated Planning and Scheduling",
+      "company": "Snowy Hydro",
+      "location": "Cooma, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4502838529",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:19:01.632716+00:00"
+    },
+    {
+      "title": "Senior Group FP&A Manager",
+      "company": "ThompsonCook",
+      "location": "Greater Sydney Area",
+      "url": "https://www.linkedin.com/jobs/view/4503383727",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:19:01.632790+00:00"
+    },
+    {
+      "title": "Senior Estimator (Renewables)",
+      "company": "Enemix",
+      "location": "Melbourne, Victoria, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504549229",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:19:01.632949+00:00"
+    },
+    {
+      "title": "Head of Financial Planning & Analysis - RL & HCS",
+      "company": "Bolton Clarke",
+      "location": "Melbourne, Victoria, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504535736",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:19:01.633022+00:00"
+    },
+    {
+      "title": "Corporate Events Coordinator",
+      "company": "ASSA ABLOY Group",
+      "location": "Oakleigh, Victoria, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4455859805",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:19:01.633107+00:00"
+    },
+    {
+      "title": "Warehousing & Materials Officer | Coppabella | 9:5",
+      "company": "Civeo Australia",
+      "location": "Rockhampton, Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4460488592",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:19:01.633181+00:00"
+    },
+    {
+      "title": "Small Business Specialist",
+      "company": "BOQ Group",
+      "location": "Townsville, Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4453515663",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:19:01.633254+00:00"
+    },
+    {
+      "title": "Head of Procurement - APAC",
+      "company": "IMC Trading",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4486971587",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:19:01.633326+00:00"
+    },
+    {
+      "title": "Product Content Lead",
+      "company": "Spotlight Ltd",
+      "location": "South Melbourne, Victoria, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4502841391",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:19:01.633472+00:00"
+    },
+    {
+      "title": "Project Commercial Lead",
+      "company": "TasWater",
+      "location": "Tasmania, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4503620664",
+      "posted_date": null,
+      "snippet": null,
+      "source": "linkedin",
+      "fetched_at": "2026-12-21T00:19:01.633697+00:00"
+    },
+    {
+      "title": "Production Operator",
+      "company": "Parmalat (Lactalis)",
+      "location": "Australia",
+      "url": "https://careers.parmalat.com.au/job-details/query/Production+Operator+/in/Australia/9859067/",
+      "posted_date": null,
+      "snippet": null,
+      "source": "parmalat",
+      "fetched_at": "2026-12-21T00:19:22.970508+00:00"
     },
     {
       "title": "Blow Moulder Operator",
@@ -1170,7 +2980,7 @@
       "posted_date": null,
       "snippet": null,
       "source": "parmalat",
-      "fetched_at": "2026-12-20T00:17:57.778058+00:00"
+      "fetched_at": "2026-12-21T00:19:23.471001+00:00"
     },
     {
       "title": "Process Operator",
@@ -1180,7 +2990,7 @@
       "posted_date": null,
       "snippet": null,
       "source": "parmalat",
-      "fetched_at": "2026-12-20T00:17:58.278564+00:00"
+      "fetched_at": "2026-12-21T00:19:23.971459+00:00"
     },
     {
       "title": "Maintenance Electrician - Lidcombe",
@@ -1190,7 +3000,7 @@
       "posted_date": null,
       "snippet": null,
       "source": "parmalat",
-      "fetched_at": "2026-12-20T00:17:58.779024+00:00"
+      "fetched_at": "2026-12-21T00:19:24.471892+00:00"
     },
     {
       "title": "Maintenance Electrician - Lidcombe",
@@ -1200,17 +3010,7 @@
       "posted_date": null,
       "snippet": null,
       "source": "parmalat",
-      "fetched_at": "2026-12-20T00:17:59.279497+00:00"
-    },
-    {
-      "title": "Production Operator",
-      "company": "Parmalat (Lactalis)",
-      "location": "Australia",
-      "url": "https://careers.parmalat.com.au/job-details/query/Production+Operator+/in/Australia/9857345/",
-      "posted_date": null,
-      "snippet": null,
-      "source": "parmalat",
-      "fetched_at": "2026-12-20T00:17:59.780066+00:00"
+      "fetched_at": "2026-12-21T00:19:24.972404+00:00"
     },
     {
       "title": "Join us at Suntory Oceania",
@@ -1220,7 +3020,7 @@
       "posted_date": null,
       "snippet": null,
       "source": "suntory",
-      "fetched_at": "2026-12-20T00:18:02.216760+00:00"
+      "fetched_at": "2026-12-21T00:19:27.093606+00:00"
     },
     {
       "title": "Join our brand new Manufacturing site in Queensland",
@@ -1230,7 +3030,7 @@
       "posted_date": null,
       "snippet": null,
       "source": "suntory",
-      "fetched_at": "2026-12-20T00:18:02.216884+00:00"
+      "fetched_at": "2026-12-21T00:19:27.093734+00:00"
     },
     {
       "title": "Head of Media Connections Planning",
@@ -1240,77 +3040,47 @@
       "posted_date": null,
       "snippet": null,
       "source": "suntory",
-      "fetched_at": "2026-12-20T00:18:02.216995+00:00"
+      "fetched_at": "2026-12-21T00:19:27.093822+00:00"
     },
     {
-      "title": "Adelaide Casual Merchandiser Adelaide Metro North (SA)",
+      "title": "Sydney Casual Merchandiser Bega, Tathra, Merimbula and Tura Beach (NSW)",
       "company": "Nestle",
       "location": "Australia",
-      "url": "https://jobdetails.nestle.com/job/Adelaide-Casual-Merchandiser-Adelaide-Metro-North-%28SA%29-SA-5000/1452355733/",
+      "url": "https://jobdetails.nestle.com/job/Sydney-Casual-Merchandiser-Bega%2C-Tathra%2C-Merimbula-and-Tura-Beach-%28NSW%29-NSW-2138/1404381733/",
       "posted_date": null,
       "snippet": null,
       "source": "nestle",
-      "fetched_at": "2026-12-20T00:18:03.981394+00:00"
+      "fetched_at": "2026-12-21T00:19:28.706438+00:00"
     },
     {
-      "title": "Sydney Casual Merchandiser Sydney CBD",
+      "title": "Brisbane Casual Merchandiser Brisbane inner Suburbs, West End, Newmarket (QLD)",
       "company": "Nestle",
       "location": "Australia",
-      "url": "https://jobdetails.nestle.com/job/Sydney-Casual-Merchandiser-Sydney-CBD-NSW-2138/1433705733/",
+      "url": "https://jobdetails.nestle.com/job/Brisbane-Casual-Merchandiser-Brisbane-inner-Suburbs%2C-West-End%2C-Newmarket-%28QLD%29-QLD-4000/1453205633/",
       "posted_date": null,
       "snippet": null,
       "source": "nestle",
-      "fetched_at": "2026-12-20T00:18:03.981542+00:00"
+      "fetched_at": "2026-12-21T00:19:28.706603+00:00"
     },
     {
-      "title": "Gympie Senior Process Engineer",
+      "title": "Sydney Casual Merchandiser Brookvale, Dee Why, Manly (NSW)",
       "company": "Nestle",
       "location": "Australia",
-      "url": "https://jobdetails.nestle.com/job/Gympie-Senior-Process-Engineer-QLD-4570/1432191333/",
+      "url": "https://jobdetails.nestle.com/job/Sydney-Casual-Merchandiser-Brookvale%2C-Dee-Why%2C-Manly-%28NSW%29-NSW-2138/1453213333/",
       "posted_date": null,
       "snippet": null,
       "source": "nestle",
-      "fetched_at": "2026-12-20T00:18:03.981641+00:00"
+      "fetched_at": "2026-12-21T00:19:28.706696+00:00"
     },
     {
-      "title": "Perth Casual Merchandiser Geraldton Area (WA)",
+      "title": "Brisbane Territory Sales Manager QLD",
       "company": "Nestle",
       "location": "Australia",
-      "url": "https://jobdetails.nestle.com/job/Perth-Casual-Merchandiser-Geraldton-Area-%28WA%29-WA-6000/1431069433/",
+      "url": "https://jobdetails.nestle.com/job/Brisbane-Territory-Sales-Manager-QLD-QLD-4000/1465722333/",
       "posted_date": null,
       "snippet": null,
       "source": "nestle",
-      "fetched_at": "2026-12-20T00:18:03.981710+00:00"
-    },
-    {
-      "title": "Gympie Manufacturing Excellence Manager",
-      "company": "Nestle",
-      "location": "Australia",
-      "url": "https://jobdetails.nestle.com/job/Gympie-Manufacturing-Excellence-Manager-QLD-4570/1461590733/",
-      "posted_date": null,
-      "snippet": null,
-      "source": "nestle",
-      "fetched_at": "2026-12-20T00:18:03.981773+00:00"
-    },
-    {
-      "title": "Perth Casual Merchandiser Perth Metro",
-      "company": "Nestle",
-      "location": "Australia",
-      "url": "https://jobdetails.nestle.com/job/Perth-Casual-Merchandiser-Perth-Metro-WA-6000/1461706033/",
-      "posted_date": null,
-      "snippet": null,
-      "source": "nestle",
-      "fetched_at": "2026-12-20T00:18:03.981841+00:00"
-    },
-    {
-      "title": "Brisbane Casual Merchandiser Maroochydore, Sunshine Coast",
-      "company": "Nestle",
-      "location": "Australia",
-      "url": "https://jobdetails.nestle.com/job/Brisbane-Casual-Merchandiser-Maroochydore%2C-Sunshine-Coast-QLD-4000/1459111633/",
-      "posted_date": null,
-      "snippet": null,
-      "source": "nestle",
-      "fetched_at": "2026-12-20T00:18:03.981902+00:00"
+      "fetched_at": "2026-12-21T00:19:28.706762+00:00"
     },
     {
       "title": "Sydney Vet Consultant NSW",
@@ -1320,27 +3090,57 @@
       "posted_date": null,
       "snippet": null,
       "source": "nestle",
-      "fetched_at": "2026-12-20T00:18:03.981985+00:00"
+      "fetched_at": "2026-12-21T00:19:28.706819+00:00"
     },
     {
-      "title": "Launceston Casual Merchandiser Launceston, TAS",
+      "title": "Sydney Casual Merchandiser WindsorRichmond area (NSW)",
       "company": "Nestle",
       "location": "Australia",
-      "url": "https://jobdetails.nestle.com/job/Launceston-Casual-Merchandiser-Launceston%2C-TAS-TAS-7250/1463238733/",
+      "url": "https://jobdetails.nestle.com/job/Sydney-Casual-Merchandiser-WindsorRichmond-area-%28NSW%29-NSW-2138/1455003333/",
       "posted_date": null,
       "snippet": null,
       "source": "nestle",
-      "fetched_at": "2026-12-20T00:18:03.982047+00:00"
+      "fetched_at": "2026-12-21T00:19:28.706878+00:00"
     },
     {
-      "title": "Smithtown Quality Compliance Coordinator",
+      "title": "Melbourne Casual Merchandiser Mildura region (VIC)",
       "company": "Nestle",
       "location": "Australia",
-      "url": "https://jobdetails.nestle.com/job/Smithtown-Quality-Compliance-Coordinator-NSW-2440/1460847633/",
+      "url": "https://jobdetails.nestle.com/job/Melbourne-Casual-Merchandiser-Mildura-region-%28VIC%29-VIC-3000/1464900033/",
       "posted_date": null,
       "snippet": null,
       "source": "nestle",
-      "fetched_at": "2026-12-20T00:18:03.982106+00:00"
+      "fetched_at": "2026-12-21T00:19:28.706956+00:00"
+    },
+    {
+      "title": "Sydney Casual Merchandiser Neutral Bay, St Leonards, Crows Nest (NSW)",
+      "company": "Nestle",
+      "location": "Australia",
+      "url": "https://jobdetails.nestle.com/job/Sydney-Casual-Merchandiser-Neutral-Bay%2C-St-Leonards%2C-Crows-Nest-%28NSW%29-NSW-2138/1455822933/",
+      "posted_date": null,
+      "snippet": null,
+      "source": "nestle",
+      "fetched_at": "2026-12-21T00:19:28.707049+00:00"
+    },
+    {
+      "title": "Brisbane Casual Merchandiser Emerald, QLD",
+      "company": "Nestle",
+      "location": "Australia",
+      "url": "https://jobdetails.nestle.com/job/Brisbane-Casual-Merchandiser-Emerald%2C-QLD-QLD-4000/1446642533/",
+      "posted_date": null,
+      "snippet": null,
+      "source": "nestle",
+      "fetched_at": "2026-12-21T00:19:28.707109+00:00"
+    },
+    {
+      "title": "Gympie Manufacturing Shift Manager Team 1",
+      "company": "Nestle",
+      "location": "Australia",
+      "url": "https://jobdetails.nestle.com/job/Gympie-Manufacturing-Shift-Manager-Team-1-QLD-4570/1467053733/",
+      "posted_date": null,
+      "snippet": null,
+      "source": "nestle",
+      "fetched_at": "2026-12-21T00:19:28.707167+00:00"
     },
     {
       "title": "Development Technologist",
@@ -1350,7 +3150,7 @@
       "posted_date": null,
       "snippet": null,
       "source": "birch-waite",
-      "fetched_at": "2026-12-20T00:18:07.362883+00:00"
+      "fetched_at": "2026-12-21T00:19:31.860457+00:00"
     }
   ]
 }
