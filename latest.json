@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-01T00:17:00.590867+00:00",
+  "fetched_at": "2027-01-02T00:17:00.133700+00:00",
   "job_count": 21,
   "jobs": [
     {
@@ -10,7 +10,7 @@
       "posted_date": null,
       "snippet": null,
       "source": "parmalat",
-      "fetched_at": "2027-01-01T00:16:44.068297+00:00"
+      "fetched_at": "2027-01-02T00:16:40.536731+00:00"
     },
     {
       "title": "End User Compute Engineer",
@@ -20,7 +20,7 @@
       "posted_date": null,
       "snippet": null,
       "source": "parmalat",
-      "fetched_at": "2027-01-01T00:16:44.568858+00:00"
+      "fetched_at": "2027-01-02T00:16:41.037206+00:00"
     },
     {
       "title": "Maintenance Fitter - Jalna",
@@ -30,7 +30,7 @@
       "posted_date": null,
       "snippet": null,
       "source": "parmalat",
-      "fetched_at": "2027-01-01T00:16:45.069365+00:00"
+      "fetched_at": "2027-01-02T00:16:41.537749+00:00"
     },
     {
       "title": "Sales Manager \u00e2\u0080\u0093 Foodservice (Victoria/Tasmania)",
@@ -40,7 +40,7 @@
       "posted_date": null,
       "snippet": null,
       "source": "parmalat",
-      "fetched_at": "2027-01-01T00:16:45.569826+00:00"
+      "fetched_at": "2027-01-02T00:16:42.038213+00:00"
     },
     {
       "title": "Process Operator Mixer",
@@ -50,7 +50,7 @@
       "posted_date": null,
       "snippet": null,
       "source": "parmalat",
-      "fetched_at": "2027-01-01T00:16:46.070292+00:00"
+      "fetched_at": "2027-01-02T00:16:42.538775+00:00"
     },
     {
       "title": "Join us at Suntory Oceania",
@@ -60,7 +60,7 @@
       "posted_date": null,
       "snippet": null,
       "source": "suntory",
-      "fetched_at": "2027-01-01T00:16:48.414219+00:00"
+      "fetched_at": "2027-01-02T00:16:49.281524+00:00"
     },
     {
       "title": "Join our brand new Manufacturing site in Queensland",
@@ -70,7 +70,7 @@
       "posted_date": null,
       "snippet": null,
       "source": "suntory",
-      "fetched_at": "2027-01-01T00:16:48.414341+00:00"
+      "fetched_at": "2027-01-02T00:16:49.281634+00:00"
     },
     {
       "title": "Manufacturing Specialist",
@@ -80,17 +80,7 @@
       "posted_date": null,
       "snippet": null,
       "source": "suntory",
-      "fetched_at": "2027-01-01T00:16:48.414415+00:00"
-    },
-    {
-      "title": "Head of Media Connections Planning",
-      "company": "Suntory Beverage & Food",
-      "location": "Australia",
-      "url": "https://careers.suntorybeverageandfood.com/job/Sydney-Head-of-Media-Connections-Planning-2000/1369565055/",
-      "posted_date": null,
-      "snippet": null,
-      "source": "suntory",
-      "fetched_at": "2027-01-01T00:16:48.414495+00:00"
+      "fetched_at": "2027-01-02T00:16:49.281707+00:00"
     },
     {
       "title": "Quality Specialist",
@@ -100,47 +90,17 @@
       "posted_date": null,
       "snippet": null,
       "source": "suntory",
-      "fetched_at": "2027-01-01T00:16:48.414610+00:00"
+      "fetched_at": "2027-01-02T00:16:49.281772+00:00"
     },
     {
-      "title": "Sydney Casual Merchandiser Rhodes, Top Ryde, Macquarie Ryde, Bankstown (NSW)",
-      "company": "Nestle",
+      "title": "Head of Media Connections Planning",
+      "company": "Suntory Beverage & Food",
       "location": "Australia",
-      "url": "https://jobdetails.nestle.com/job/Sydney-Casual-Merchandiser-Rhodes%2C-Top-Ryde%2C-Macquarie-Ryde%2C-Bankstown-%28NSW%29-NSW-2138/1419005633/",
+      "url": "https://careers.suntorybeverageandfood.com/job/Sydney-Head-of-Media-Connections-Planning-2000/1369565055/",
       "posted_date": null,
       "snippet": null,
-      "source": "nestle",
-      "fetched_at": "2027-01-01T00:16:49.764521+00:00"
-    },
-    {
-      "title": "Brisbane Casual Merchandiser Brisbane North",
-      "company": "Nestle",
-      "location": "Australia",
-      "url": "https://jobdetails.nestle.com/job/Brisbane-Casual-Merchandiser-Brisbane-North-QLD-4000/1459552733/",
-      "posted_date": null,
-      "snippet": null,
-      "source": "nestle",
-      "fetched_at": "2027-01-01T00:16:49.764685+00:00"
-    },
-    {
-      "title": "Smithtown Consumer Quality Co ordinator",
-      "company": "Nestle",
-      "location": "Australia",
-      "url": "https://jobdetails.nestle.com/job/Smithtown-Consumer-Quality-Co-ordinator-NSW-2440/1460845133/",
-      "posted_date": null,
-      "snippet": null,
-      "source": "nestle",
-      "fetched_at": "2027-01-01T00:16:49.764744+00:00"
-    },
-    {
-      "title": "Gympie Production Operator",
-      "company": "Nestle",
-      "location": "Australia",
-      "url": "https://jobdetails.nestle.com/job/Gympie-Production-Operator-QLD-4570/1449689233/",
-      "posted_date": null,
-      "snippet": null,
-      "source": "nestle",
-      "fetched_at": "2027-01-01T00:16:49.764793+00:00"
+      "source": "suntory",
+      "fetched_at": "2027-01-02T00:16:49.281833+00:00"
     },
     {
       "title": "Melbourne Casual Merchandiser Benalla area, VIC",
@@ -150,7 +110,7 @@
       "posted_date": null,
       "snippet": null,
       "source": "nestle",
-      "fetched_at": "2027-01-01T00:16:49.764850+00:00"
+      "fetched_at": "2027-01-02T00:16:50.720289+00:00"
     },
     {
       "title": "Melbourne B2B Business Development Manager North West Melbourne Metro Region",
@@ -160,47 +120,87 @@
       "posted_date": null,
       "snippet": null,
       "source": "nestle",
-      "fetched_at": "2027-01-01T00:16:49.764915+00:00"
+      "fetched_at": "2027-01-02T00:16:50.720431+00:00"
     },
     {
-      "title": "Sydney B2B Business Development Manager Western Sydney & Canberra",
+      "title": "Sydney Casual Merchandiser Rhodes, Top Ryde, Macquarie Ryde, Bankstown (NSW)",
       "company": "Nestle",
       "location": "Australia",
-      "url": "https://jobdetails.nestle.com/job/Sydney-B2B-Business-Development-Manager-Western-Sydney-&-Canberra-NSW-2138/1467566633/",
+      "url": "https://jobdetails.nestle.com/job/Sydney-Casual-Merchandiser-Rhodes%2C-Top-Ryde%2C-Macquarie-Ryde%2C-Bankstown-%28NSW%29-NSW-2138/1419005633/",
       "posted_date": null,
       "snippet": null,
       "source": "nestle",
-      "fetched_at": "2027-01-01T00:16:49.764972+00:00"
+      "fetched_at": "2027-01-02T00:16:50.720518+00:00"
     },
     {
-      "title": "Sydney B2B Business Development Manager Northern Sydney, Central Coast, Hunter Valley & Newcastle Region",
+      "title": "Gympie Apprentice Electrician",
       "company": "Nestle",
       "location": "Australia",
-      "url": "https://jobdetails.nestle.com/job/Sydney-B2B-Business-Development-Manager-Northern-Sydney%2C-Central-Coast%2C-Hunter-Valley-&-Newcastle-Region-NSW-2138/1467547733/",
+      "url": "https://jobdetails.nestle.com/job/Gympie-Apprentice-Electrician-QLD-4570/1460876433/",
       "posted_date": null,
       "snippet": null,
       "source": "nestle",
-      "fetched_at": "2027-01-01T00:16:49.765032+00:00"
+      "fetched_at": "2027-01-02T00:16:50.720580+00:00"
     },
     {
-      "title": "Brisbane B2B Business Development Manager North Brisbane & Regional QLD",
+      "title": "Gympie Senior Project Engineer",
       "company": "Nestle",
       "location": "Australia",
-      "url": "https://jobdetails.nestle.com/job/Brisbane-B2B-Business-Development-Manager-North-Brisbane-&-Regional-QLD-QLD-4000/1468039733/",
+      "url": "https://jobdetails.nestle.com/job/Gympie-Senior-Project-Engineer-QLD-4570/1467082933/",
       "posted_date": null,
       "snippet": null,
       "source": "nestle",
-      "fetched_at": "2027-01-01T00:16:49.765093+00:00"
+      "fetched_at": "2027-01-02T00:16:50.720730+00:00"
     },
     {
-      "title": "Sydney Casual Merchandiser Kurri, Cessnock, Singleton (NSW)",
+      "title": "Brisbane Casual Merchandiser Brisbane inner Suburbs, West End, Newmarket (QLD)",
       "company": "Nestle",
       "location": "Australia",
-      "url": "https://jobdetails.nestle.com/job/Sydney-Casual-Merchandiser-Kurri%2C-Cessnock%2C-Singleton-%28NSW%29-NSW-2138/1417383933/",
+      "url": "https://jobdetails.nestle.com/job/Brisbane-Casual-Merchandiser-Brisbane-inner-Suburbs%2C-West-End%2C-Newmarket-%28QLD%29-QLD-4000/1453205633/",
       "posted_date": null,
       "snippet": null,
       "source": "nestle",
-      "fetched_at": "2027-01-01T00:16:49.765146+00:00"
+      "fetched_at": "2027-01-02T00:16:50.720792+00:00"
+    },
+    {
+      "title": "Brisbane Casual Merchandiser Emerald, QLD",
+      "company": "Nestle",
+      "location": "Australia",
+      "url": "https://jobdetails.nestle.com/job/Brisbane-Casual-Merchandiser-Emerald%2C-QLD-QLD-4000/1446642533/",
+      "posted_date": null,
+      "snippet": null,
+      "source": "nestle",
+      "fetched_at": "2027-01-02T00:16:50.720861+00:00"
+    },
+    {
+      "title": "Gympie Manufacturing Shift Manager Team 1",
+      "company": "Nestle",
+      "location": "Australia",
+      "url": "https://jobdetails.nestle.com/job/Gympie-Manufacturing-Shift-Manager-Team-1-QLD-4570/1467053733/",
+      "posted_date": null,
+      "snippet": null,
+      "source": "nestle",
+      "fetched_at": "2027-01-02T00:16:50.720917+00:00"
+    },
+    {
+      "title": "Brisbane Casual Merchandiser Brisbane North",
+      "company": "Nestle",
+      "location": "Australia",
+      "url": "https://jobdetails.nestle.com/job/Brisbane-Casual-Merchandiser-Brisbane-North-QLD-4000/1459552733/",
+      "posted_date": null,
+      "snippet": null,
+      "source": "nestle",
+      "fetched_at": "2027-01-02T00:16:50.720966+00:00"
+    },
+    {
+      "title": "Perth Casual Merchandiser Kalgoorlie, WA",
+      "company": "Nestle",
+      "location": "Australia",
+      "url": "https://jobdetails.nestle.com/job/Perth-Casual-Merchandiser-Kalgoorlie%2C-WA-WA-6000/1454970033/",
+      "posted_date": null,
+      "snippet": null,
+      "source": "nestle",
+      "fetched_at": "2027-01-02T00:16:50.721018+00:00"
     },
     {
       "title": "Development Technologist",
@@ -210,7 +210,7 @@
       "posted_date": null,
       "snippet": null,
       "source": "birch-waite",
-      "fetched_at": "2027-01-01T00:17:00.587743+00:00"
+      "fetched_at": "2027-01-02T00:17:00.130724+00:00"
     }
   ]
 }
